@@ -1,0 +1,12 @@
+.navContainer > div > svg > path {
+  stroke: #858699;
+}
+.navContainer > div:hover > svg > path {
+  stroke: #969af9;
+}
+.navContainer > div > svg > g > path {
+  stroke: #858699;
+}
+.navContainer > div:hover > svg > g > path {
+  stroke: #969af9;
+}

@@ -1,5 +1,7 @@
 import { Geist, Geist_Mono, Inter } from "next/font/google";
+import Sidebar from "./components/sidebar/Sidebar";
 import "./globals.css";
+import styles from "./page.module.css";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -14,7 +16,15 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body className={`${inter.variable} `}>{children}</body>
+      <body className={`${inter.variable} `}>
+        <div className={styles.layout}>
+          <Sidebar />
+          <div className={styles.mainContainer}>
+            {/* Header here */}
+            {children}
+          </div>
+        </div>
+      </body>
     </html>
   );
 }
