@@ -1,4 +1,4 @@
-import { Geist, Geist_Mono, Inter } from "next/font/google";
+import { Inter } from "next/font/google";
 import Sidebar from "./components/sidebar/Sidebar";
 import Header from "./components/header/Header";
 import "./globals.css";
