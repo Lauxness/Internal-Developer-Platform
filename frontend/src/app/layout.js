@@ -20,9 +20,9 @@ export default function RootLayout({ children }) {
       <body className={`${inter.variable} `}>
         <div className={styles.layout}>
           <Sidebar />
-          <Header />
+
           <div className={styles.mainContainer}>
-            {/* Header here */}
+            <Header />
             {children}
           </div>
         </div>

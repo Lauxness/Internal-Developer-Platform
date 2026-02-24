@@ -13,16 +13,17 @@
   align-items: center;
   justify-content: center;
 }
-
-.main {
+.layout {
   display: flex;
-  min-height: 100vh;
-  width: 100%;
-  max-width: 800px;
+
+  align-items: center;
+}
+.mainContainer {
+  display: flex;
   flex-direction: column;
   align-items: flex-start;
-  justify-content: space-between;
-  padding: 120px 60px;
+  flex: 1 0 0;
+  align-self: stretch;
 }
 
 .intro {
