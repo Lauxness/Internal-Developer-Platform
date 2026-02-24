@@ -8,6 +8,7 @@
   height: 100vh;
   align-self: stretch;
   border-right: 1px solid #2c2d3d;
+  user-select: none;
 }
 .topContainer {
   display: flex;
