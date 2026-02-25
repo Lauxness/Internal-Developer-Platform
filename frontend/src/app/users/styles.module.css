@@ -16,7 +16,7 @@
 .tableHeader th {
   align-items: center;
   gap: 24px;
-  padding: 13px 24px;
+  padding: 12px 24px;
   text-align: left;
   color: #85869b;
   color: color(display-p3 0.5216 0.5255 0.6);
@@ -38,6 +38,10 @@
   font-style: normal;
   font-weight: 500;
   line-height: normal;
+}
+
+.tableBody tr {
+  border-bottom: 1px solid rgba(129, 135, 255, 0);
 }
 .tableBody tr:hover {
   border-bottom: 1px solid rgba(129, 135, 255, 0.25);

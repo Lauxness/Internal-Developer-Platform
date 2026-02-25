@@ -2,6 +2,7 @@ import React from "react";
 import TopHeader from "../components/topHeader/TopHeader";
 import globalStyle from "../globalStyle.module.css";
 import styles from "./styles.module.css";
+
 const UsersPage = () => {
   const sampleData = [
     {
@@ -35,7 +36,7 @@ const UsersPage = () => {
       <div className={globalStyle.mainContainer}>
         <div className={globalStyle.container}>
           <TopHeader buttonText="Add User" topbarTitle="Users" />
-          {/* Table */}
+          {/* Users Table */}
           <div className={styles.tableContainer}>
             <table className={styles.table}>
               <thead className={styles.tableHeader}>
