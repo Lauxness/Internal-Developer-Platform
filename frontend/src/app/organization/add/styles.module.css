@@ -29,7 +29,7 @@
   font-weight: 400;
   line-height: normal;
 }
-.createProjectForm {
+.createOrganizationFormContainer {
   display: flex;
   padding: 24px;
   flex-direction: column;

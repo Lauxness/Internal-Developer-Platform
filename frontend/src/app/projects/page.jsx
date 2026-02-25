@@ -169,7 +169,7 @@ const ProjectsPage = () => {
             <table className={styles.table}>
               <thead>
                 <tr>
-                  <th width="25%">Name</th>
+                  <th>Name</th>
                   <th>Version</th>
                   <th>CPU Used/Limit</th>
                   <th>Memory Used/Limit</th>
