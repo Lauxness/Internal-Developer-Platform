@@ -91,7 +91,7 @@ const Sidebar = () => {
         {/* Navigations */}
         <div className={styles.navContainer}>
           <div
-            className={`${styles.nav} ${pathname === "/home" ? styles.active : ""}`}
+            className={`${styles.nav} ${pathname.includes("/home") ? styles.active : ""}`}
             onClick={navToHome}
           >
             <svg
@@ -126,7 +126,7 @@ const Sidebar = () => {
             <p>Home</p>
           </div>
           <div
-            className={`${styles.nav} ${pathname === "/organization" ? styles.active : ""}`}
+            className={`${styles.nav} ${pathname.includes("/organization") ? styles.active : ""}`}
             onClick={navToOrganization}
           >
             <svg
@@ -148,7 +148,7 @@ const Sidebar = () => {
           </div>
           <div
             onClick={navToProject}
-            className={`${styles.nav} ${pathname === "/projects" ? styles.active : ""}`}
+            className={`${styles.nav} ${pathname.includes("/projects") ? styles.active : ""}`}
           >
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -169,7 +169,7 @@ const Sidebar = () => {
           </div>
           <div
             onClick={navToUsers}
-            className={`${styles.nav} ${pathname === "/users" ? styles.active : ""}`}
+            className={`${styles.nav} ${pathname.includes("/users") ? styles.active : ""}`}
           >
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -190,7 +190,7 @@ const Sidebar = () => {
           </div>
           <div
             onClick={navToRoles}
-            className={`${styles.nav} ${pathname === "/roles" ? styles.active : ""}`}
+            className={`${styles.nav} ${pathname.includes("/roles") ? styles.active : ""}`}
           >
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -240,7 +240,7 @@ const Sidebar = () => {
           </div>
           <div
             onClick={navToCredentials}
-            className={`${styles.nav} ${pathname === "/credentials" ? styles.active : ""}`}
+            className={`${styles.nav} ${pathname.includes("/credentials") ? styles.active : ""}`}
           >
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -261,7 +261,7 @@ const Sidebar = () => {
           </div>
           <div
             onClick={navToAgents}
-            className={`${styles.nav} ${pathname === "/agents" ? styles.active : ""}`}
+            className={`${styles.nav} ${pathname.includes("/agents") ? styles.active : ""}`}
           >
             <svg
               xmlns="http://www.w3.org/2000/svg"

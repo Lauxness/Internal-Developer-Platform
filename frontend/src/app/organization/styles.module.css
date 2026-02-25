@@ -17,7 +17,6 @@
   padding: 12px 24px;
   gap: 17px;
   text-align: start;
-  align-self: stretch;
 }
 .tableContainer > table > thead > tr {
   border-bottom: 1px solid #212235;

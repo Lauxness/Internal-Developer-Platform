@@ -69,9 +69,9 @@ const OrganizationPage = () => {
             <table className={styles.table}>
               <thead>
                 <tr>
-                  <th>Organization Name</th>
-                  <th>Date Created</th>
-                  <th>Actions</th>
+                  <th width="45%">Organization Name</th>
+                  <th width="45%">Date Created</th>
+                  <th width="10%">Actions</th>
                 </tr>
               </thead>
 

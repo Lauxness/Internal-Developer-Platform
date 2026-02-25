@@ -55,6 +55,7 @@
   border-radius: 6px;
   border-radius: 6px;
   border: 1px solid #5358f200;
+  cursor: pointer;
 }
 .mngEnvKeyButton > p {
   color: #8187ff;
@@ -74,4 +75,20 @@
 }
 .mngEnvKeyButton:hover path {
   stroke: white;
+}
+.cancelButton {
+  display: flex;
+  height: 36px;
+  padding: 9px 12px;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  border-radius: 6px;
+  border: 0.5px solid #4e537e;
+  cursor: pointer;
+}
+.cancelButton:hover {
+  border-radius: 6px;
+  border: 1px solid #8e98e7;
+  background: linear-gradient(180deg, #8e98e6 0%, #4d537e 100%);
 }
