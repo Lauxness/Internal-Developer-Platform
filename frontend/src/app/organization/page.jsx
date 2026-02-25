@@ -71,7 +71,7 @@ const OrganizationPage = () => {
                 <tr>
                   <th width="45%">Organization Name</th>
                   <th width="45%">Date Created</th>
-                  <th width="10%">Actions</th>
+                  <th width="10%"></th>
                 </tr>
               </thead>
 

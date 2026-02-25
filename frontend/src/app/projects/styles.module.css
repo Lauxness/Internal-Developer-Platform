@@ -19,7 +19,7 @@
 .tableContainer > table > thead > tr > th,
 .tableContainer > table > tbody > tr > td {
   padding: 12px 24px;
-  gap: 16px;
+
   text-align: start;
   align-self: stretch;
 }
