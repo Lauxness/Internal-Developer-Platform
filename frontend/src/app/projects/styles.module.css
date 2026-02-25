@@ -1,0 +1,97 @@
+.tableContainer {
+  width: 100%;
+}
+.tableContainer > table,
+.tableContainer > table > thead {
+  border-collapse: collapse;
+  border: none;
+  width: 100%;
+}
+.tableContainer {
+  height: calc(100vh - 170px);
+  overflow-y: auto;
+}
+
+.tableContainer > table > thead > tr > th {
+  text-wrap: nowrap;
+}
+
+.tableContainer > table > thead > tr > th,
+.tableContainer > table > tbody > tr > td {
+  padding: 12px 24px;
+  gap: 16px;
+  text-align: start;
+  align-self: stretch;
+}
+.tableContainer > table > thead > tr {
+  border-bottom: 1px solid #212235;
+  background: #1c1d2b;
+}
+.tableContainer > table > tbody > tr > td {
+  color: #eeeffd;
+  font-family: Inter;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.tableContainer > table > tbody > tr {
+  border-bottom: 1px solid rgba(129, 135, 255, 0);
+  cursor: pointer;
+}
+.tableContainer > table > tbody > tr:hover {
+  border-bottom: 1px solid rgba(129, 135, 255, 0.25);
+  background: rgba(129, 135, 255, 0.05);
+}
+.tableContainer > table > thead > tr > th {
+  color: #85869b;
+  font-family: Inter;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.actions {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 12px;
+  align-self: stretch;
+}
+.iconButton {
+  display: flex;
+  padding: 6px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  aspect-ratio: 1/1;
+  background-color: rgba(255, 255, 255, 0);
+  outline: none;
+  border: 1px solid #959aff00;
+  cursor: pointer;
+  border-radius: 50%;
+}
+.iconButton:hover {
+  border: 1px solid #959aff;
+  background: linear-gradient(180deg, #696b95 0%, #20202d 100%);
+}
+.iconButton:hover path {
+  stroke: white;
+}
+.used {
+  color: #50d85f;
+  font-family: Inter;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.limit {
+  color: #85869b;
+  font-family: Inter;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
