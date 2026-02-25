@@ -6,27 +6,27 @@ import styles from "./styles.module.css";
 const RolesPage = () => {
   const sampleData = [
     {
-      name: "organizatio-owner",
+      name: "organization-owner",
       orgId: "67160a5ae69144ff19aafb86",
       permissions: "35 Permissions",
     },
     {
-      name: "organizatio-owner",
+      name: "organization-owner",
       orgId: "67160a5ae69144ff19aafb86",
       permissions: "35 Permissions",
     },
     {
-      name: "organizatio-owner",
+      name: "organization-owner",
       orgId: "67160a5ae69144ff19aafb86",
       permissions: "35 Permissions",
     },
     {
-      name: "organizatio-owner",
+      name: "organization-owner",
       orgId: "67160a5ae69144ff19aafb86",
       permissions: "35 Permissions",
     },
     {
-      name: "organizatio-owner",
+      name: "organization-owner",
       orgId: "67160a5ae69144ff19aafb86",
       permissions: "35 Permissions",
     },

@@ -13,7 +13,8 @@ const HeaderDetails = () => {
     { name: "Organization Y" },
     { name: "Organization Z" },
   ];
-  const [open, setOpen] = useState(false);
+  const [openOrgDropdown, setOpenOrgDropdown] = useState(false);
+  const [openProfileDropdown, setOpenProfileDropdown] = useState(false);
   const [selectedOrg, setSelectedOrg] = useState(null);
 
   const handleOrgSelect = (index) => {
@@ -31,7 +32,7 @@ const HeaderDetails = () => {
             <p>Organization</p>
             <div className={orgStyles.dropdownContainer}>
               {/* Dropdown Menu*/}
-              {open && (
+              {openOrgDropdown && (
                 <div className={orgStyles.dropdown}>
                   {/* Organization Header and Search  */}
                   <div className={orgStyles.orgSearchContainer}>
@@ -160,7 +161,7 @@ const HeaderDetails = () => {
               {/* Button */}
               <div
                 className={orgStyles.dropdownBtn}
-                onClick={() => setOpen(!open)}
+                onClick={() => setOpenOrgDropdown(!openOrgDropdown)}
               >
                 <p>Project Moonshot Inc.</p>
                 <div>
@@ -186,7 +187,10 @@ const HeaderDetails = () => {
       </div>
 
       {/* Profile Section */}
-      <div className={profileStyles.profileContainer}>
+      <div
+        className={profileStyles.profileContainer}
+        onClick={() => setOpenProfileDropdown(!openProfileDropdown)}
+      >
         {/* Profile */}
         <div className={profileStyles.profileBadge}>
           {/* Username and Role*/}
@@ -213,12 +217,15 @@ const HeaderDetails = () => {
           </div>
         </div>
 
-        {/* do later */}
         {/* Dropdown */}
-        <div className={profileStyles.dropdownContainer}>
-          <div></div>
-          <div></div>
-        </div>
+        {openProfileDropdown && (
+          <div className={profileStyles.dropdownContainer}>
+            {/* Settings */}
+            <div className={profileStyles.settingsBtn}></div>
+            {/* Logout */}
+            <div className={profileStyles}></div>
+          </div>
+        )}
       </div>
     </>
   );

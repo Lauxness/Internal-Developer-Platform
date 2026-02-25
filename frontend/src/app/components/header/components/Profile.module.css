@@ -4,6 +4,8 @@
   height: 44px;
   flex-direction: column;
   align-items: flex-end;
+  cursor: pointer;
+  position: relative;
 }
 .profileBadge {
   display: flex;
@@ -67,4 +69,39 @@
   aspect-ratio: 1/1;
   border-radius: 32px;
   background: url(/profile/PROFILE.svg) lightgray 50% / cover no-repeat;
+}
+
+.dropdownContainer {
+  display: flex;
+  padding: 6px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  align-self: stretch;
+  border-radius: 6px;
+  background: #2d3144;
+  background: color(display-p3 0.1787 0.1913 0.2605);
+  box-shadow: 0 2px 15px 0 rgba(0, 0, 0, 0.25);
+  box-shadow: 0 2px 15px 0 color(display-p3 0 0 0 / 0.25);
+  cursor: pointer;
+  position: absolute;
+  top: 100%;
+  margin-top: 2px;
+}
+
+.settingsBtn {
+  display: flex;
+  padding: 8px 12px;
+  align-items: center;
+  gap: 10px;
+  align-self: stretch;
+  border-radius: 4px;
+}
+.logoutBtn {
+  display: flex;
+  padding: 8px 12px;
+  align-items: center;
+  gap: 10px;
+  align-self: stretch;
+  border-radius: 4px;
 }
