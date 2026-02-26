@@ -88,6 +88,7 @@
   box-shadow: 0 2px 15px 0 rgba(0, 0, 0, 0.25);
   box-shadow: 0 2px 15px 0 color(display-p3 0 0 0 / 0.25);
   position: absolute;
+  z-index: 1;
   top: 100%;
   margin-top: 8px;
   left: 0;
@@ -198,8 +199,10 @@
 .orgList:hover {
   border-radius: 4px;
   background: #3c4159;
+  color: #acb0ff;
   background: color(display-p3 0.2398 0.2548 0.3399);
 }
+
 .orgList {
   display: flex;
   padding: 6px;
@@ -207,6 +210,9 @@
   gap: 10px;
   align-self: stretch;
   border-radius: 4px;
+}
+.orgList:hover .iconTxt p {
+  color: #acb0ff;
 }
 .iconTxt {
   display: flex;

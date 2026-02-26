@@ -77,7 +77,8 @@
   flex-direction: column;
   align-items: flex-start;
   gap: 6px;
-  align-self: stretch;
+  width: 100%;
+  left: 0;
   border-radius: 6px;
   background: #2d3144;
   background: color(display-p3 0.1787 0.1913 0.2605);
@@ -86,22 +87,41 @@
   cursor: pointer;
   position: absolute;
   top: 100%;
-  margin-top: 2px;
+  margin-top: 3px;
 }
 
-.settingsBtn {
-  display: flex;
-  padding: 8px 12px;
-  align-items: center;
-  gap: 10px;
-  align-self: stretch;
-  border-radius: 4px;
-}
+.settingsBtn,
 .logoutBtn {
   display: flex;
   padding: 8px 12px;
   align-items: center;
   gap: 10px;
   align-self: stretch;
+  color: #acb0ff;
   border-radius: 4px;
+}
+.settingsBtn:hover,
+.logoutBtn:hover {
+  background: #3c4159;
+  background: color(display-p3 0.2392 0.2549 0.3412);
+
+  color: #d2d3e1;
+  color: color(display-p3 0.8235 0.8275 0.8784);
+}
+.btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.settingsBtn,
+.logoutBtn > p {
+  color: #acb0ff;
+  color: color(display-p3 0.678 0.6895 1);
+  font-family: Inter;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
 }
