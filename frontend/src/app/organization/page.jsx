@@ -50,14 +50,6 @@ const OrganizationPage = () => {
       organizationName: "Project Moonshot Inc.",
       dateCreated: "2024-10-21 08:01:30.556 +0000 UTC",
     },
-    {
-      organizationName: "Project Moonshot Inc.",
-      dateCreated: "2024-10-21 08:01:30.556 +0000 UTC",
-    },
-    {
-      organizationName: "Project Moonshot Inc.",
-      dateCreated: "2024-10-21 08:01:30.556 +0000 UTC",
-    },
   ];
 
   return (

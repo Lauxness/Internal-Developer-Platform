@@ -10,8 +10,13 @@
 .tableContainer {
   height: calc(100vh - 170px);
   overflow-y: auto;
+  position: relative;
 }
-
+.tableContainer th {
+  background-color: #1c1d2b;
+  top: 0;
+  position: sticky;
+}
 .tableContainer > table > thead > tr > th,
 .tableContainer > table > tbody > tr > td {
   padding: 12px 24px;
