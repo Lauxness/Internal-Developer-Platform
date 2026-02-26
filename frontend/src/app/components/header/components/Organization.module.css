@@ -45,6 +45,7 @@
   cursor: pointer;
   position: relative;
 }
+
 .dropdownBtn {
   display: inline-flex;
   align-items: center;
@@ -92,6 +93,18 @@
   top: 100%;
   margin-top: 8px;
   left: 0;
+  animation-name: dropDownAnimation;
+  animation-duration: 200ms;
+}
+@keyframes dropDownAnimation {
+  0% {
+    opacity: 0;
+    transform: translateY(-10%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .orgSearchContainer {
@@ -196,6 +209,7 @@
   flex-direction: column;
   align-items: flex-start;
 }
+
 .orgList:hover {
   border-radius: 4px;
   background: #3c4159;

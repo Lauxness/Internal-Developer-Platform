@@ -1,8 +1,8 @@
 "use client";
 
 import React from "react";
-import orgStyles from "./Organization.module.css";
-import profileStyles from "./Profile.module.css";
+import orgStyle from "./organization.module.css";
+import profileStyle from "./profile.module.css";
 
 import { useState } from "react";
 
@@ -24,22 +24,22 @@ const HeaderDetails = () => {
   return (
     <>
       {/* Organization and Dropdown Section*/}
-      <div className={orgStyles.organizationContainer}>
-        <div className={orgStyles.orgContainer}>
+      <div className={orgStyle.organizationContainer}>
+        <div className={orgStyle.orgContainer}>
           {/* Logo */}
-          <div className={orgStyles.orgLogo}></div>
-          <div className={orgStyles.orgName}>
+          <div className={orgStyle.orgLogo}></div>
+          <div className={orgStyle.orgName}>
             <p>Organization</p>
-            <div className={orgStyles.dropdownContainer}>
+            <div className={orgStyle.dropdownContainer}>
               {/* Dropdown Menu*/}
               {openOrgDropdown && (
-                <div className={orgStyles.dropdown}>
+                <div className={orgStyle.dropdown}>
                   {/* Organization Header and Search  */}
-                  <div className={orgStyles.orgSearchContainer}>
+                  <div className={orgStyle.orgSearchContainer}>
                     {/* Header */}
-                    <div className={orgStyles.createBtnContainer}>
+                    <div className={orgStyle.createBtnContainer}>
                       <p>Organization</p>
-                      <div className={orgStyles.createBtn}>
+                      <div className={orgStyle.createBtn}>
                         <p>Create</p>
                         <svg
                           xmlns="http://www.w3.org/2000/svg"
@@ -80,8 +80,8 @@ const HeaderDetails = () => {
                       </div>
                     </div>
                     {/* Search */}
-                    <div className={orgStyles.srchInputContainer}>
-                      <div className={orgStyles.srchInputGroup}>
+                    <div className={orgStyle.srchInputContainer}>
+                      <div className={orgStyle.srchInputGroup}>
                         <svg
                           xmlns="http://www.w3.org/2000/svg"
                           width="18"
@@ -112,7 +112,7 @@ const HeaderDetails = () => {
                           </defs>
                         </svg>
                         <input
-                          className={orgStyles.placeholderTxt}
+                          className={orgStyle.placeholderTxt}
                           type="text"
                           name="search"
                           id=""
@@ -123,16 +123,16 @@ const HeaderDetails = () => {
                   </div>
 
                   {/* Select Options */}
-                  <div className={orgStyles.optionsContainer}>
+                  <div className={orgStyle.optionsContainer}>
                     {orgList.map((org, index) => {
                       return (
                         <div
-                          className={orgStyles.orgList}
+                          className={orgStyle.orgList}
                           key={index}
                           onClick={() => handleOrgSelect(index)}
                         >
                           <div
-                            className={`${orgStyles.iconTxt} ${index === selectedOrg ? orgStyles.active : ""}`}
+                            className={`${orgStyle.iconTxt} ${index === selectedOrg ? orgStyle.active : ""}`}
                           >
                             <svg
                               xmlns="http://www.w3.org/2000/svg"
@@ -160,7 +160,7 @@ const HeaderDetails = () => {
               )}
               {/* Button */}
               <div
-                className={orgStyles.dropdownBtn}
+                className={orgStyle.dropdownBtn}
                 onClick={() => setOpenOrgDropdown(!openOrgDropdown)}
               >
                 <p>Project Moonshot Inc.</p>
@@ -188,20 +188,20 @@ const HeaderDetails = () => {
 
       {/* Profile Section */}
       <div
-        className={profileStyles.profileContainer}
+        className={profileStyle.profileContainer}
         onClick={() => setOpenProfileDropdown(!openProfileDropdown)}
       >
         {/* Profile */}
-        <div className={profileStyles.profileBadge}>
+        <div className={profileStyle.profileBadge}>
           {/* Username and Role*/}
-          <div className={profileStyles.nameRole}>
-            <p className={profileStyles.userName}>JM Grills</p>
-            <p className={profileStyles.userRole}>Super Admin</p>
+          <div className={profileStyle.nameRole}>
+            <p className={profileStyle.userName}>JM Grills</p>
+            <p className={profileStyle.userRole}>Super Admin</p>
           </div>
 
           {/* User profile*/}
-          <div className={profileStyles.userImgContainer}>
-            <div className={profileStyles.userPic}></div>
+          <div className={profileStyle.userImgContainer}>
+            <div className={profileStyle.userPic}></div>
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width="24"
@@ -219,11 +219,11 @@ const HeaderDetails = () => {
 
         {/* Dropdown */}
         {openProfileDropdown && (
-          <div className={profileStyles.dropdownContainer}>
+          <div className={profileStyle.dropdownContainer}>
             {/* Settings */}
-            <div className={profileStyles.settingsBtn}>
+            <div className={profileStyle.settingsBtn}>
               {/* Icon */}
-              <div className={profileStyles.btn}>
+              <div className={profileStyle.btn}>
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   width={20}
@@ -250,9 +250,9 @@ const HeaderDetails = () => {
               <p>Settings</p>
             </div>
             {/* Logout */}
-            <div className={profileStyles.logoutBtn}>
+            <div className={profileStyle.logoutBtn}>
               {/* Icon */}
-              <div className={profileStyles.btn}>
+              <div className={profileStyle.btn}>
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   width={20}
