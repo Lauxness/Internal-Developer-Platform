@@ -11,6 +11,14 @@ const page = () => {
     { permission: "user.update" },
     { permission: "robot.create" },
     { permission: "user.delete" },
+    { permission: "robot.list" },
+    { permission: "robot.delete" },
+    { permission: "project.delete" },
+    { permission: "project.update" },
+    { permission: "service.create" },
+    { permission: "service.list" },
+    { permission: "service.delete" },
+    { permission: "service.update" },
   ];
   return (
     <div className={globalStyle.section}>
@@ -62,7 +70,7 @@ const page = () => {
                           type="text"
                           name=""
                           id=""
-                          placeholder="Enter Email"
+                          placeholder="nino.moonshot@gmail.com" //static
                           className={editUserStyle.placeholderTxt}
                         />
                       </div>
@@ -81,7 +89,7 @@ const page = () => {
                           type="text"
                           name=""
                           id=""
-                          placeholder="Enter full name"
+                          placeholder="Nino Paul Cervantes" //static
                           className={editUserStyle.placeholderTxt}
                         />
                       </div>

@@ -1,9 +1,14 @@
+"use client";
+
 import React from "react";
 import TopHeader from "../components/topHeader/TopHeader";
 import globalStyle from "../globalStyle.module.css";
 import styles from "./styles.module.css";
+import { useRouter } from "next/navigation";
 
 const RolesPage = () => {
+  const router = useRouter();
+
   const sampleData = [
     {
       name: "organization-owner",
@@ -41,16 +46,20 @@ const RolesPage = () => {
             <table className={styles.table}>
               <thead className={styles.tableHeader}>
                 <tr>
-                  <th width="30%">Email</th>
-                  <th width="30%">Full Name</th>
-                  <th width="30%">Date Created</th>
+                  <th width="30%">Name</th>
+                  <th width="30%">Organization ID</th>
+                  <th width="30%">Permissions</th>
                   <th></th>
                 </tr>
               </thead>
               <tbody className={styles.tableBody}>
-                {sampleData.map((data, index) => {
+                {sampleData.map((data, role) => {
+                  //role or user?
                   return (
-                    <tr key={index}>
+                    <tr
+                      key={role}
+                      onClick={() => router.push(`/roles/${role.id}`)}
+                    >
                       <td>{data.name}</td>
                       <td>{data.orgId}</td>
                       <td>{data.permissions}</td>
