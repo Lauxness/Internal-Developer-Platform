@@ -20,7 +20,22 @@ const page = () => {
             <TopToolTip />
             <div className={createCredStyle.inputFieldContainer}>
               {/* Project Name Input Container */}
-              <div></div>
+              <div className={createCredStyle.projectName}>
+                <div className={createCredStyle.label}>
+                  <p className={createCredStyle.labelTxt}>Project Name</p>
+                  <p className={createCredStyle.required}>*</p>
+                </div>
+                {/* Content */}
+                <div className={createCredStyle.credInputField}>
+                  <input
+                    type="text"
+                    name=""
+                    id=""
+                    placeholder="Enter Email"
+                    className={createCredStyle.placeholderTxt}
+                  />
+                </div>
+              </div>
             </div>
           </div>
         </div>

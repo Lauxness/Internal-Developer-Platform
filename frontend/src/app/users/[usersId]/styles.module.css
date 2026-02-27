@@ -76,6 +76,19 @@
   gap: 2px;
   align-self: stretch;
 }
+.label > .required {
+  color: #cfb000;
+  font-weight: 600;
+}
+.label > .optionalTxt {
+  color: #85869b;
+  color: color(display-p3 0.5216 0.5255 0.6);
+  font-family: Inter;
+  font-size: 16 px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: normal;
+}
 .label > p {
   color: #d2d3e1;
   color: color(display-p3 0.8235 0.8275 0.8784);
@@ -85,6 +98,7 @@
   font-weight: 400;
   line-height: normal;
 }
+
 .inputField {
   display: flex;
   flex-direction: column;
