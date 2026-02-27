@@ -23,7 +23,7 @@ const Page = () => {
     { permission: "service.update" },
   ];
 
-  const [showPrompt, setShowPrompt] = useState(false);
+  const [showPrompt, setShowPrompt] = useState(true);
 
   return (
     <div className={globalStyle.section}>
@@ -81,7 +81,7 @@ const Page = () => {
                           className={editUserStyle.placeholderTxt}
                         />
                       </div>
-                      <Prompts showPrompt={false} />
+                      <Prompts show={showPrompt} />
                     </div>
                   </div>
                   {/* Full Name */}
@@ -102,6 +102,7 @@ const Page = () => {
                           className={editUserStyle.placeholderTxt}
                         />
                       </div>
+                      <Prompts show={showPrompt} />
                     </div>
                   </div>
                 </form>
