@@ -144,6 +144,7 @@ const AddProject = () => {
           triggerState={triggerAddServicesModal}
         />
       )}
+
       <div className={globalStyle.section}>
         <div className={globalStyle.mainContainer}>
           <div className={globalStyle.container}>

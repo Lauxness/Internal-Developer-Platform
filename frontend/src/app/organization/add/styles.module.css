@@ -149,8 +149,7 @@
 }
 .inputField > input {
   display: flex;
-  height: 44px;
-  padding: 12px 16px;
+  padding: 12px;
   flex-direction: column;
   justify-content: center;
   align-items: flex-start;
