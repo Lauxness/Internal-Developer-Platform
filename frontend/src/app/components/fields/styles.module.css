@@ -19,9 +19,10 @@
   line-height: normal;
   caret-color: #575bc7;
 }
-.input:focus {
+.input:focus,
+.input:active {
   border-radius: 6px;
-  border: 1px solid #a8aac1;
+  border: 1px solid #959aff;
   background: rgba(75, 79, 109, 0.25);
 }
 .input:hover {
