@@ -1,8 +1,8 @@
 "use client";
 
 import React from "react";
-import orgStyle from "./organization.module.css";
-import profileStyle from "./profile.module.css";
+import orgStyle from "./Organization.module.css";
+import profileStyle from "./Profile.module.css";
 
 import { useState } from "react";
 
