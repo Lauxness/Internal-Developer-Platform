@@ -12,13 +12,13 @@ const page = () => {
     { permission: "robot.create" },
     { permission: "user.delete" },
     { permission: "robot.list" },
-    { permission: "robot.delete" },
-    { permission: "project.delete" },
-    { permission: "project.update" },
-    { permission: "service.create" },
-    { permission: "service.list" },
-    { permission: "service.delete" },
-    { permission: "service.update" },
+    // { permission: "robot.delete" },
+    // { permission: "project.delete" },
+    // { permission: "project.update" },
+    // { permission: "service.create" },
+    // { permission: "service.list" },
+    // { permission: "service.delete" },
+    // { permission: "service.update" },
   ];
   return (
     <div className={globalStyle.section}>

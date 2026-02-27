@@ -11,19 +11,19 @@ const Page = () => {
     { permission: "user.create" },
     { permission: "user.list" },
     { permission: "user.update" },
-    { permission: "robot.create" },
-    { permission: "user.delete" },
-    { permission: "robot.list" },
-    { permission: "robot.delete" },
-    { permission: "project.delete" },
-    { permission: "project.update" },
-    { permission: "service.create" },
-    { permission: "service.list" },
-    { permission: "service.delete" },
-    { permission: "service.update" },
+    // { permission: "robot.create" },
+    // { permission: "user.delete" },
+    // { permission: "robot.list" },
+    // { permission: "robot.delete" },
+    // { permission: "project.delete" },
+    // { permission: "project.update" },
+    // { permission: "service.create" },
+    // { permission: "service.list" },
+    // { permission: "service.delete" },
+    // { permission: "service.update" },
   ];
 
-  const [showPrompt, setShowPrompt] = useState(true);
+  const [showPrompt, setShowPrompt] = useState(false);
 
   return (
     <div className={globalStyle.section}>
