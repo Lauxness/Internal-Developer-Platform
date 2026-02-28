@@ -5,21 +5,29 @@ import globalStyle from "../../globalStyle.module.css";
 import createCredStyle from "./styles.module.css";
 import TopToolTip from "@/app/components/topToolTip/TopToolTip";
 import TextField from "@/app/components/fields/textfield";
+import Prompts from "@/app/components/prompts/Prompts";
 
 const Page = () => {
-  const fileInputRef = useRef(null);
-  const [fileName, setFileName] = useState("");
-
-  const handleClick = () => {
-    fileInputRef.current.click();
-  };
-
+  const [selectedFile, setSelectedFile] = useState(null);
+  // Click
   const handleFileChange = (e) => {
     const file = e.target.files[0];
     if (file) {
-      setFileName(file.name);
-      console.log(file); // you can send this to backend later
+      setSelectedFile(file);
+      console.log(file); //send this to backend later
     }
+  };
+  // Drag/Drop
+  const handleDrop = (e) => {
+    e.preventDefault();
+
+    const file = e.dataTransfer.files[0];
+    if (file) {
+      setSelectedFile(file);
+    }
+  };
+  const handleDragOver = (e) => {
+    e.preventDefault();
   };
   return (
     <div className={globalStyle.section}>
@@ -44,6 +52,7 @@ const Page = () => {
                 {/* Content */}
                 <div className={createCredStyle.credInputField}>
                   <TextField placeHolder="Enter Credential Name" />
+                  <Prompts show={false} />
                 </div>
               </div>
               {/* Upload File */}
@@ -51,24 +60,25 @@ const Page = () => {
                 {/* Label */}
                 <div className={createCredStyle.label}>
                   <p>Upload File</p>
+                  {/* Optional or Required */}
+                  {/* <p className={createCredStyle.optionalTxt}>(Optional)</p> */}{" "}
                 </div>
-
-                {/* Hidden File Input */}
-                <input
-                  type="file"
-                  ref={fileInputRef}
-                  onChange={handleFileChange}
-                  style={{ display: "none" }}
-                />
-
-                {/* Custom Upload Box */}
-                <div
+                {/* Upload File */}
+                <label
                   className={createCredStyle.upload}
-                  onClick={handleClick}
-                  style={{ cursor: "pointer" }}
+                  onDragOver={handleDragOver}
+                  onDrop={handleDrop}
                 >
-                  {fileName ? (
-                    <p>{fileName}</p>
+                  <input
+                    type="file"
+                    onChange={handleFileChange}
+                    style={{ display: "none" }}
+                  />
+                  {selectedFile ? (
+                    <p className={createCredStyle.chooseTxt}>
+                      {/* Display file name only */}
+                      {selectedFile.name}
+                    </p>
                   ) : (
                     <>
                       <p className={createCredStyle.chooseTxt}>
@@ -79,7 +89,7 @@ const Page = () => {
                       </p>
                     </>
                   )}
-                </div>
+                </label>
               </div>
             </div>
           </div>
