@@ -6,6 +6,7 @@ import styles from "./styles.module.css";
 import { useRouter } from "next/navigation";
 import ViewIcon from "../components/icons/view";
 import DeleteIcon from "../components/icons/delete";
+import SuccessToast from "../components/toast/success/successToast";
 
 const UsersPage = () => {
   const router = useRouter();
@@ -32,6 +33,7 @@ const UsersPage = () => {
   ];
   return (
     <div className={globalStyle.section}>
+      <SuccessToast message="New User added successfully" />
       <div className={globalStyle.mainContainer}>
         <div className={globalStyle.container}>
           <TopHeader buttonText="Add User" topbarTitle="Users" />

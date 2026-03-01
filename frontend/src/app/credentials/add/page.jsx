@@ -47,7 +47,7 @@ const Page = () => {
               <div className={createCredStyle.projectName}>
                 <div className={createCredStyle.label}>
                   <p className={createCredStyle.labelTxt}>Project Name</p>
-                  <p className={createCredStyle.required}>*</p>
+                  {/* <p className={createCredStyle.required}>*</p> */}
                 </div>
                 {/* Content */}
                 <div className={createCredStyle.credInputField}>
