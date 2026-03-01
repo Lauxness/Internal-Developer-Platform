@@ -1,45 +1,112 @@
-import React from "react";
+import React, { useState } from "react";
 import styles from "./styles.module.css";
 import CloseIcon from "@/app/components/icons/close";
 import TextField from "@/app/components/fields/textfield";
-const AddConfigMapModal = () => {
+import AddIcon from "@/app/components/icons/add";
+import PrimaryButton from "@/app/components/buttons/primarybutton/PrimaryButton";
+const AddVariableModal = (props) => {
+  const [isGeneric, setIsGeneric] = useState(true);
   return (
     <div className={styles.container}>
       <div className={styles.modal}>
-        <div className={styles.modalHeader}>
+        <div className={styles.header}>
           <p>Environment Variables</p>
-          <CloseIcon />
+          <CloseIcon onClick={() => props.setTriggerAddVariable(false)} />
         </div>
         <div className={styles.contentContainer}>
           <div>
             <div className={styles.contentHeader}>
-              <div>
+              <div
+                className={isGeneric ? styles.selectActive : ""}
+                onClick={() => setIsGeneric(true)}
+              >
                 <p>Generic</p>
               </div>
-              <div>
-                <p>Generic</p>
+              <div
+                className={!isGeneric ? styles.selectActive : ""}
+                onClick={() => setIsGeneric(false)}
+              >
+                <p>Connection String</p>
               </div>
             </div>
             <div className={styles.fieldContainer}>
               <div className={styles.fields}>
-                <div>
-                  <div>
-                    <div>
-                      <p>Key</p>
-                      <TextField placeHolder="Enter variable key" />
+                {isGeneric ? (
+                  <>
+                    <div className={styles.horizontalInput}>
+                      <div>
+                        <div>
+                          <p>Key</p>
+                          <TextField placeHolder="Enter variable key" />
+                        </div>
+                        <div>
+                          <p>Value</p>
+                          <TextField placeHolder="Enter Value" />
+                        </div>
+                      </div>
                     </div>
-                    <div>
-                      <p>Value</p>
-                      <TextField placeHolder="Enter" />
+                    <div className={styles.verticalInput}>
+                      <div>
+                        <div>
+                          <p>Description (Optional)</p>
+                        </div>
+
+                        <textarea
+                          name=""
+                          id=""
+                          placeholder="Enter a description"
+                        ></textarea>
+                      </div>
                     </div>
-                  </div>
-                </div>
+                  </>
+                ) : (
+                  <>
+                    <div className={styles.verticalInput}>
+                      <div>
+                        <div>
+                          <p>Variable Name</p>
+                        </div>
+                        <TextField />
+                      </div>
+                    </div>
+                    <div className={styles.horizontalInput}>
+                      <div>
+                        <div>
+                          <p>Protocol</p>
+                          <TextField placeHolder="MongoDB" />
+                        </div>
+                        <div>
+                          <p>Service</p>
+                          <TextField placeHolder="Select a service" />
+                        </div>
+                      </div>
+                    </div>
+                    <div className={styles.authenticationContainer}>
+                      <p>Authentication (Optional)</p>
+                      <div className={styles.horizontalInput}>
+                        <div>
+                          <div>
+                            <p>Protocol</p>
+                            <TextField placeHolder="MongoDB" />
+                          </div>
+                          <div>
+                            <p>Service</p>
+                            <TextField placeHolder="Select a service" />
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </>
+                )}
               </div>
             </div>
           </div>
+        </div>
+        <div className={styles.addButtonContainer}>
+          <PrimaryButton />
         </div>
       </div>
     </div>
   );
 };
-export default AddConfigMapModal;
+export default AddVariableModal;

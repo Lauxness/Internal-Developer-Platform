@@ -18,7 +18,7 @@
 }
 .projectDetails {
   display: flex;
-  padding: 0 36px;
+  padding: 0 24px;
   flex-direction: column;
   align-items: flex-start;
   gap: 10px;

@@ -5,11 +5,26 @@ import TopHeader from "@/app/components/topHeader/TopHeader";
 import styles from "./styles.module.css";
 import variableStyles from "./variableStyles.module.css";
 import TextField from "@/app/components/fields/textfield";
+import AddVariableModal from "./variableModals/AddVariableModal/AddVariableModal";
+import AddVolumeModal from "./variableModals/AddVolumes/AddVolumeModal";
+import AddConfigMapModal from "./variableModals/AddConfigMap/AddConfigMapModal";
+import DeleteIcon from "@/app/components/icons/delete";
 const AddServices = () => {
   const [triggerVariableDropDown, setTriggerVariableDropDown] = useState(false);
-
+  const [triggerAddVariable, setTriggerAddVariable] = useState(false);
+  const [triggerAddVolume, setTriggerAddVolume] = useState(false);
+  const [triggeAddConfigMap, setTriggerAddConfigMap] = useState(true);
   return (
     <div className={globalStyle.section}>
+      {triggerAddVariable && (
+        <AddVariableModal setTriggerAddVariable={setTriggerAddVariable} />
+      )}
+      {triggerAddVolume && (
+        <AddVolumeModal setTriggerAddVolume={setTriggerAddVolume} />
+      )}
+      {triggeAddConfigMap && (
+        <AddConfigMapModal setTriggerAddConfigMap={setTriggerAddConfigMap} />
+      )}
       <div className={globalStyle.mainContainer}>
         <div className={globalStyle.container}>
           <TopHeader
@@ -245,13 +260,34 @@ const AddServices = () => {
                     </div>
                     {triggerVariableDropDown && (
                       <div className={variableStyles.dropDownContainer}>
-                        <div>
+                        <div
+                          onClick={() => {
+                            setTriggerAddVariable(true);
+                            setTriggerVariableDropDown(
+                              !triggerVariableDropDown,
+                            );
+                          }}
+                        >
                           <p>Environment Variables</p>
                         </div>
-                        <div>
+                        <div
+                          onClick={() => {
+                            setTriggerAddVolume(true);
+                            setTriggerVariableDropDown(
+                              !triggerVariableDropDown,
+                            );
+                          }}
+                        >
                           <p>Volumes</p>
                         </div>
-                        <div>
+                        <div
+                          onClick={() => {
+                            setTriggerAddConfigMap(true);
+                            setTriggerVariableDropDown(
+                              !triggerVariableDropDown,
+                            );
+                          }}
+                        >
                           <p>Config Maps</p>
                         </div>
                       </div>
@@ -282,6 +318,11 @@ const AddServices = () => {
                             <p>No Environment Variables added</p>
                           </div>
                         </div>
+                        {/* <div className={variableStyles.variable}>
+                          <p>REQUEST_SERVICE_GRPC</p>
+                          <p>request-service:50053</p>
+                          <DeleteIcon />
+                        </div> */}
                       </div>
                     </div>
                   </div>
