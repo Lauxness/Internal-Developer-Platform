@@ -7,6 +7,7 @@ import styles from "./styles.module.css";
 import { useRouter } from "next/navigation";
 import ViewIcon from "../components/icons/view";
 import DeleteIcon from "../components/icons/delete";
+import SuccessToast from "../components/toast/success/successToast";
 
 const RolesPage = () => {
   const router = useRouter();
@@ -45,6 +46,7 @@ const RolesPage = () => {
   ];
   return (
     <div className={globalStyle.section}>
+      <SuccessToast message="New Role added successfully!" />
       <div className={globalStyle.mainContainer}>
         <div className={globalStyle.container}>
           <TopHeader buttonText="Add Role" topbarTitle="Roles" />
