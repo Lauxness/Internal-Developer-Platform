@@ -47,7 +47,7 @@ const Page = () => {
                     <div className={editUserStyle.inputContainer}>
                       <div className={editUserStyle.label}>
                         <p>Role</p>
-                        <p className={editUserStyle.required}>*</p>
+                        {/* <p className={editUserStyle.required}>*</p> */}
                       </div>
                       <div className={editUserStyle.inputField}>
                         <select

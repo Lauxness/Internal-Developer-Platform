@@ -1,6 +1,6 @@
 .input {
   display: flex;
-  padding: 12px;
+  padding: 12px 16px;
   flex-direction: column;
   justify-content: center;
   align-items: flex-start;
