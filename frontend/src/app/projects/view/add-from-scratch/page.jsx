@@ -9,11 +9,12 @@ import AddVariableModal from "./variableModals/AddVariableModal/AddVariableModal
 import AddVolumeModal from "./variableModals/AddVolumes/AddVolumeModal";
 import AddConfigMapModal from "./variableModals/AddConfigMap/AddConfigMapModal";
 import DeleteIcon from "@/app/components/icons/delete";
+import CustomCheckbox from "@/app/components/checkbox/CheckBox";
 const AddServices = () => {
   const [triggerVariableDropDown, setTriggerVariableDropDown] = useState(false);
   const [triggerAddVariable, setTriggerAddVariable] = useState(false);
   const [triggerAddVolume, setTriggerAddVolume] = useState(false);
-  const [triggeAddConfigMap, setTriggerAddConfigMap] = useState(true);
+  const [triggeAddConfigMap, setTriggerAddConfigMap] = useState(false);
   return (
     <div className={globalStyle.section}>
       {triggerAddVariable && (
@@ -123,6 +124,7 @@ const AddServices = () => {
                     <div className={styles.additionalDetailsHeader}>
                       <div>
                         <p>Auto Scaling</p>
+                        <CustomCheckbox id="scalingCheckBox" />
                       </div>
                     </div>
                     <div className={styles.additionalDetailsFields}>
@@ -147,6 +149,7 @@ const AddServices = () => {
                     <div className={styles.additionalDetailsHeader}>
                       <div>
                         <p>Readiness</p>
+                        <CustomCheckbox id="readiNessCheckBox" />
                       </div>
                     </div>
                     <div className={styles.additionalDetailsFields}>
@@ -176,6 +179,7 @@ const AddServices = () => {
                     <div className={styles.additionalDetailsHeader}>
                       <div>
                         <p>Liveness</p>
+                        <CustomCheckbox id="liveNessCheckBox" />
                       </div>
                     </div>
                     <div className={styles.additionalDetailsFields}>

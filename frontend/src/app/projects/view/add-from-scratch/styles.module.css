@@ -18,7 +18,7 @@
 }
 .projectDetails {
   display: flex;
-  padding: 0 24px;
+  padding: 0 36px;
   flex-direction: column;
   align-items: flex-start;
   gap: 10px;
@@ -146,7 +146,7 @@
 }
 .additionalDetails {
   display: flex;
-  padding: 0 36px 50px 36px;
+  padding: 20px;
   flex-direction: column;
   align-items: flex-start;
   gap: 16px;
@@ -154,7 +154,7 @@
 }
 .additionalDetails > div {
   display: flex;
-  padding: 24px;
+  padding: 20px;
   flex-direction: column;
   align-items: flex-start;
   gap: 10px;
