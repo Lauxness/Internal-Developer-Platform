@@ -3,6 +3,9 @@ import globalStyle from "../../globalStyle.module.css";
 import TopHeader from "@/app/components/topHeader/TopHeader";
 import styles from "./styles.module.css";
 import TopToolTip from "@/app/components/topToolTip/TopToolTip";
+import TextField from "@/app/components/fields/textfield";
+import SelectField from "@/app/components/select/SelectField";
+import WarningIcon from "@/app/components/icons/warning";
 const AddProject = () => {
   return (
     <div className={globalStyle.section}>
@@ -24,37 +27,9 @@ const AddProject = () => {
                   </p>
                 </div>
                 <div className={styles.inputField}>
-                  <input type="text" placeholder="Enter project name" />
+                  <TextField placeHolder="Enter project name" />
                   <div className={styles.prompts}>
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      width={20}
-                      height={20}
-                      viewBox="0 0 20 20"
-                      fill="none"
-                    >
-                      <path
-                        d="M2.5 10C2.5 10.9849 2.69399 11.9602 3.0709 12.8701C3.44781 13.7801 4.00026 14.6069 4.6967 15.3033C5.39314 15.9997 6.21993 16.5522 7.12987 16.9291C8.03982 17.306 9.01509 17.5 10 17.5C10.9849 17.5 11.9602 17.306 12.8701 16.9291C13.7801 16.5522 14.6069 15.9997 15.3033 15.3033C15.9997 14.6069 16.5522 13.7801 16.9291 12.8701C17.306 11.9602 17.5 10.9849 17.5 10C17.5 8.01088 16.7098 6.10322 15.3033 4.6967C13.8968 3.29018 11.9891 2.5 10 2.5C8.01088 2.5 6.10322 3.29018 4.6967 4.6967C3.29018 6.10322 2.5 8.01088 2.5 10Z"
-                        stroke="#CCA04F"
-                        strokeWidth={1.5}
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                      />
-                      <path
-                        d="M10 6.66699V10.0003"
-                        stroke="#CCA04F"
-                        strokeWidth={1.5}
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                      />
-                      <path
-                        d="M10 13.333H10.0083"
-                        stroke="#CCA04F"
-                        strokeWidth={1.5}
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                      />
-                    </svg>
+                    <WarningIcon />
                     <p>The name is already in used. You can try another.</p>
                   </div>
                 </div>
@@ -66,7 +41,7 @@ const AddProject = () => {
                   </p>
                 </div>
                 <div className={styles.inputField}>
-                  <input type="text" placeholder="Version" />
+                  <TextField placeHolder="Version" />
                 </div>
               </div>
               <div className={styles.inputGroup}>
@@ -76,9 +51,14 @@ const AddProject = () => {
                   </p>
                 </div>
                 <div className={styles.inputField}>
-                  <select name="" id="">
-                    <option value="">Select</option>
-                  </select>
+                  <SelectField
+                    label="Select"
+                    options={[
+                      { label: "Option", value: "option" },
+                      { label: "Option 1", value: "option 1" },
+                      { label: "Option 2", value: "option 2" },
+                    ]}
+                  />
                 </div>
               </div>
               <div className={styles.inputGroup}>
@@ -88,17 +68,14 @@ const AddProject = () => {
                   </p>
                 </div>
                 <div className={styles.inputField}>
-                  <select name="" id="">
-                    <option value="">Select</option>
-                    <option value="">Select</option>
-                    <option value="">Select</option>
-                    <option value="">Select</option>
-                    <option value="">Select</option>
-                    <option value="">Select</option>
-                    <option value="">Select</option>
-                    <option value="">Select</option>
-                    <option value="">Select</option>
-                  </select>
+                  <SelectField
+                    label="Select"
+                    options={[
+                      { label: "Option", value: "option" },
+                      { label: "Option 1", value: "option 1" },
+                      { label: "Option 2", value: "option 2" },
+                    ]}
+                  />
                 </div>
               </div>
             </div>

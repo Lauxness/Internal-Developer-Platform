@@ -4,14 +4,13 @@ import CloseIcon from "@/app/components/icons/close";
 import TextField from "@/app/components/fields/textfield";
 import AddIcon from "@/app/components/icons/add";
 import PrimaryButton from "@/app/components/buttons/primarybutton/PrimaryButton";
-const AddConfigMapModal = (props) => {
-  const [isGeneric, setIsGeneric] = useState(true);
+const AddVolumeModal = (props) => {
   return (
     <div className={styles.container}>
       <div className={styles.modal}>
         <div className={styles.header}>
           <p>Volumes</p>
-          <CloseIcon onClick={() => props.setTriggerAddConfigMap(false)} />
+          <CloseIcon onClick={() => props.setTriggerAddVolume(false)} />
         </div>
         <div className={styles.contentContainer}>
           <div>
@@ -20,49 +19,41 @@ const AddConfigMapModal = (props) => {
                 <div className={styles.horizontalInput}>
                   <div>
                     <div>
-                      <p>Sub Path</p>
+                      <p>Name</p>
                       <TextField placeHolder="Enter volume name" />
                     </div>
                     <div>
-                      <p>Mount Path</p>
+                      <p>Path</p>
                       <TextField placeHolder="Enter path    " />
                     </div>
                   </div>
                 </div>
-
-                <div className={styles.radioButtonsContainer}>
+                <div className={styles.horizontalInput}>
                   <div>
-                    <p>Type</p>
                     <div>
-                      {" "}
-                      <div>
-                        <label className={styles.radio}>
-                          <input type="radio" name="typeOption" />
-                          <span className={styles.custom}></span>
-                          Raw
-                        </label>
-                      </div>
-                      <div>
-                        <label className={styles.radio}>
-                          <input type="radio" name="typeOption" />
-                          <span className={styles.custom}></span>
-                          Credential
-                        </label>
-                      </div>
+                      <p>Existing Claim (Optional)</p>
+                      <TextField placeHolder="Create new PVC" />
+                    </div>
+                    <div>
+                      <p>Volume size (MB)</p>
+                      <TextField placeHolder="0" />
                     </div>
                   </div>
                 </div>
                 <div className={styles.verticalInput}>
                   <div>
                     <div>
-                      <p>Value</p>
+                      <p>Storage Class name</p>
                     </div>
-
-                    <textarea
-                      name=""
-                      id=""
-                      placeholder="Enter a description"
-                    ></textarea>
+                    <TextField placeHolder="e.g., efs-sc" />
+                  </div>
+                </div>
+                <div className={styles.verticalInput}>
+                  <div>
+                    <div>
+                      <p>Access Mode</p>
+                    </div>
+                    <TextField placeHolder="ReadWriteOnce (RWO) - Single node read-write" />
                   </div>
                 </div>
               </div>
@@ -76,4 +67,4 @@ const AddConfigMapModal = (props) => {
     </div>
   );
 };
-export default AddConfigMapModal;
+export default AddVolumeModal;

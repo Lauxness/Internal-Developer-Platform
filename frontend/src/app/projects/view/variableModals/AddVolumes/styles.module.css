@@ -13,7 +13,7 @@
 .modal {
   display: flex;
   width: 593px;
-  height: 566px;
+
   padding: 16px 16px 24px 16px;
   flex-direction: column;
   align-items: flex-start;
@@ -173,6 +173,7 @@
   line-height: normal;
   letter-spacing: 0.16px;
 }
+
 .authenticationContainer {
   display: flex;
   padding: 12px 12px 32px 12px;

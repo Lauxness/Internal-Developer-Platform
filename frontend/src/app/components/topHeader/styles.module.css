@@ -44,7 +44,7 @@
   display: flex;
   justify-content: flex-end;
   align-items: center;
-  gap: 10px;
+  gap: 5px;
 }
 .searchBarContainer {
   display: flex;
@@ -55,14 +55,14 @@
 }
 .button {
   display: flex;
-  padding: 8px 12px;
+  padding: 7px 15px;
   justify-content: center;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
+  border-radius: 6px;
   border-radius: 6px;
   border: 0.5px solid #8187ff;
   background: rgba(83, 89, 242, 0.25);
-  cursor: pointer;
 }
 .button:hover {
   background: linear-gradient(180deg, #5359f2 0%, #2e3288 100%);

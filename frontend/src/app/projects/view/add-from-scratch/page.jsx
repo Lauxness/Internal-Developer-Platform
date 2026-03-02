@@ -5,11 +5,12 @@ import TopHeader from "@/app/components/topHeader/TopHeader";
 import styles from "./styles.module.css";
 import variableStyles from "./variableStyles.module.css";
 import TextField from "@/app/components/fields/textfield";
-import AddVariableModal from "./variableModals/AddVariableModal/AddVariableModal";
-import AddVolumeModal from "./variableModals/AddVolumes/AddVolumeModal";
-import AddConfigMapModal from "./variableModals/AddConfigMap/AddConfigMapModal";
+import AddVariableModal from "../variableModals/AddVariableModal/AddVariableModal";
+import AddVolumeModal from "../variableModals/AddVolumes/AddVolumeModal";
+import AddConfigMapModal from "../variableModals/AddConfigMap/AddConfigMapModal";
 import DeleteIcon from "@/app/components/icons/delete";
 import CustomCheckbox from "@/app/components/checkbox/CheckBox";
+import SelectField from "@/app/components/select/SelectField";
 const AddServices = () => {
   const [triggerVariableDropDown, setTriggerVariableDropDown] = useState(false);
   const [triggerAddVariable, setTriggerAddVariable] = useState(false);
@@ -78,15 +79,25 @@ const AddServices = () => {
                   <div>
                     <div>
                       <p>Ingress</p>
-                      <select name="" id="">
-                        <option value="">Select</option>
-                      </select>
+                      <SelectField
+                        label="Select"
+                        options={[
+                          { label: "Option", value: "option" },
+                          { label: "Option 1", value: "option 1" },
+                          { label: "Option 2", value: "option 2" },
+                        ]}
+                      />
                     </div>
                     <div>
                       <p>Ingress</p>
-                      <select name="" id="">
-                        <option value="">Select</option>
-                      </select>
+                      <SelectField
+                        label="Select"
+                        options={[
+                          { label: "Option", value: "option" },
+                          { label: "Option 1", value: "option 1" },
+                          { label: "Option 2", value: "option 2" },
+                        ]}
+                      />
                     </div>
                   </div>
                 </div>
@@ -131,13 +142,13 @@ const AddServices = () => {
                       <div>
                         <div>
                           <div>
-                            <p>Name</p>
+                            <p>Minimum pods</p>
 
-                            <TextField placeHolder="Enter service name" />
+                            <TextField placeHolder="1" />
                           </div>
                           <div>
-                            <p>Version</p>
-                            <TextField placeHolder="Services version" />
+                            <p>Maximum pods</p>
+                            <TextField placeHolder="1" />
                           </div>
                         </div>
                       </div>
@@ -157,17 +168,12 @@ const AddServices = () => {
                         <div>
                           <div>
                             <p>Readiness Path</p>
-                            <input
-                              type="text"
-                              placeholder="Enter Readiness path"
-                            />
+
+                            <TextField placeHolder="Enter Readiness path" />
                           </div>
                           <div>
                             <p>Readiness Port</p>
-                            <input
-                              type="text"
-                              placeholder="Enter Readiness port"
-                            />
+                            <TextField placeHolder="Enter Readiness port" />
                           </div>
                         </div>
                       </div>

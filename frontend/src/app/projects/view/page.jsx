@@ -4,10 +4,15 @@ import globalStyle from "../../globalStyle.module.css";
 import TopHeader from "@/app/components/topHeader/TopHeader";
 import styles from "./styles.module.css";
 import AddServicesModal from "./AddServicesModal/AddServicesModal";
+import { useRouter, usePathname } from "next/navigation";
 const AddProject = () => {
   const [triggerAddServicesModal, setTriggerAddServicesModal] = useState(false);
+  const router = useRouter();
+
+  const pathName = usePathname();
   const sampleData = [
     {
+      id: 1,
       name: "accounting-service",
       version: "v1",
       health: {
@@ -24,6 +29,7 @@ const AddProject = () => {
       ports: "3000:3000, 50054:50054",
     },
     {
+      id: 2,
       name: "accounting-service",
       version: "v1",
       health: {
@@ -40,6 +46,7 @@ const AddProject = () => {
       ports: "3000:3000, 50054:50054",
     },
     {
+      id: 3,
       name: "accounting-service",
       version: "v1",
       health: {
@@ -56,70 +63,7 @@ const AddProject = () => {
       ports: "3000:3000, 50054:50054",
     },
     {
-      name: "accounting-service",
-      version: "v1",
-      health: {
-        overall: "Healthy",
-        liveness: "Unreachable",
-        readiness: "Ready",
-      },
-      status: {
-        deployment: "Healthy",
-        replicas: "1/1",
-      },
-      image: "xuru.isaachybrid.com/698d24e36c2855a6f0d8cf9b/accounting-service",
-      ingress: "",
-      ports: "3000:3000, 50054:50054",
-    },
-    {
-      name: "accounting-service",
-      version: "v1",
-      health: {
-        overall: "Healthy",
-        liveness: "Unreachable",
-        readiness: "Ready",
-      },
-      status: {
-        deployment: "Healthy",
-        replicas: "1/1",
-      },
-      image: "xuru.isaachybrid.com/698d24e36c2855a6f0d8cf9b/accounting-service",
-      ingress: "",
-      ports: "3000:3000, 50054:50054",
-    },
-    {
-      name: "accounting-service",
-      version: "v1",
-      health: {
-        overall: "Healthy",
-        liveness: "Unreachable",
-        readiness: "Ready",
-      },
-      status: {
-        deployment: "Healthy",
-        replicas: "1/1",
-      },
-      image: "xuru.isaachybrid.com/698d24e36c2855a6f0d8cf9b/accounting-service",
-      ingress: "",
-      ports: "3000:3000, 50054:50054",
-    },
-    {
-      name: "accounting-service",
-      version: "v1",
-      health: {
-        overall: "Healthy",
-        liveness: "Unreachable",
-        readiness: "Ready",
-      },
-      status: {
-        deployment: "Healthy",
-        replicas: "1/1",
-      },
-      image: "xuru.isaachybrid.com/698d24e36c2855a6f0d8cf9b/accounting-service",
-      ingress: "",
-      ports: "3000:3000, 50054:50054",
-    },
-    {
+      id: 4,
       name: "accounting-service",
       version: "v1",
       health: {
@@ -173,7 +117,12 @@ const AddProject = () => {
                 <tbody>
                   {sampleData.map((services, index) => {
                     return (
-                      <tr key={index}>
+                      <tr
+                        key={index}
+                        onClick={() =>
+                          router.push(`${pathName}/${services.id}`)
+                        }
+                      >
                         <td>{services.name}</td>
                         <td style={{ textAlign: "center" }}>
                           {services.version}
