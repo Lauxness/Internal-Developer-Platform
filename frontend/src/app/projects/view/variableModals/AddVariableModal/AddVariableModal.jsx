@@ -4,8 +4,8 @@ import CloseIcon from "@/app/components/icons/close";
 import TextField from "@/app/components/fields/textfield";
 import AddIcon from "@/app/components/icons/add";
 import PrimaryButton from "@/app/components/buttons/primarybutton/PrimaryButton";
+import SelectField from "@/app/components/select/SelectField";
 const AddVariableModal = (props) => {
-  const [isGeneric, setIsGeneric] = useState(true);
   return (
     <div className={styles.container}>
       <div className={styles.modal}>
@@ -73,11 +73,25 @@ const AddVariableModal = (props) => {
                       <div>
                         <div>
                           <p>Protocol</p>
-                          <TextField placeHolder="MongoDB" />
+                          <SelectField
+                            label="Select"
+                            options={[
+                              { label: "Option", value: "option" },
+                              { label: "Option 1", value: "option 1" },
+                              { label: "Option 2", value: "option 2" },
+                            ]}
+                          />
                         </div>
                         <div>
                           <p>Service</p>
-                          <TextField placeHolder="Select a service" />
+                          <SelectField
+                            label="Select"
+                            options={[
+                              { label: "Option", value: "option" },
+                              { label: "Option 1", value: "option 1" },
+                              { label: "Option 2", value: "option 2" },
+                            ]}
+                          />
                         </div>
                       </div>
                     </div>

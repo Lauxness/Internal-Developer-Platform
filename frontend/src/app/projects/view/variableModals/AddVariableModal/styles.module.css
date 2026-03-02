@@ -13,7 +13,7 @@
 .modal {
   display: flex;
   width: 593px;
-
+  height: 566px;
   padding: 16px 16px 24px 16px;
   flex-direction: column;
   align-items: flex-start;
@@ -170,8 +170,22 @@
   font-family: inter;
   font-style: normal;
   font-weight: 400;
+  outline: none;
   line-height: normal;
   letter-spacing: 0.16px;
+}
+.verticalInput textarea:focus {
+  border-radius: 6px;
+  border: 1px solid #959aff;
+  background: rgba(75, 79, 109, 0.25);
+}
+.verticalInput textarea:focus::placeholder {
+  color: #4b4f6d;
+  font-family: Inter;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
 }
 .authenticationContainer {
   display: flex;
