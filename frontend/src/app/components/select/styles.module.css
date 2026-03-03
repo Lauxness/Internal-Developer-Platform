@@ -32,11 +32,15 @@
   width: 100%;
   left: 0;
   border-radius: 6px;
-  border: 1px solid #353a4c;
+  border: 1px solid #4e5474;
   background: #282b39;
   animation-name: showDD;
   animation-duration: 200ms;
   z-index: 20;
+}
+.isFocused {
+  border: 1px solid #969af9;
+  background: #282b39;
 }
 
 @keyframes showDD {
