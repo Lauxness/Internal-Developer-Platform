@@ -5,6 +5,7 @@ import editUserStyle from "./styles.module.css";
 import Prompts from "@/app/components/prompts/Prompts";
 import { useState } from "react";
 import TextField from "@/app/components/fields/textfield";
+import SelectField from "@/app/components/select/SelectField";
 
 const Page = () => {
   const sampleData = [
@@ -12,16 +13,16 @@ const Page = () => {
     { permission: "user.create" },
     { permission: "user.list" },
     { permission: "user.update" },
-    // { permission: "robot.create" },
-    // { permission: "user.delete" },
-    // { permission: "robot.list" },
-    // { permission: "robot.delete" },
-    // { permission: "project.delete" },
-    // { permission: "project.update" },
-    // { permission: "service.create" },
-    // { permission: "service.list" },
-    // { permission: "service.delete" },
-    // { permission: "service.update" },
+    { permission: "robot.create" },
+    { permission: "user.delete" },
+    { permission: "robot.list" },
+    { permission: "robot.delete" },
+    { permission: "project.delete" },
+    { permission: "project.update" },
+    { permission: "service.create" },
+    { permission: "service.list" },
+    { permission: "service.delete" },
+    { permission: "service.update" },
   ];
 
   return (
@@ -48,25 +49,14 @@ const Page = () => {
                 {/* Input fields */}
                 <form className={editUserStyle.fields}>
                   {/* Role and Dropdown */}
-                  <div className={editUserStyle.selectRoleContainer}>
-                    <div className={editUserStyle.inputContainer}>
-                      <div className={editUserStyle.label}>
-                        <p>Role</p>
-                        {/* <p className={editUserStyle.required}>*</p> */}
-                      </div>
-                      <div className={editUserStyle.inputField}>
-                        <select
-                          name="role"
-                          className={editUserStyle.selectField}
-                        >
-                          <option value="">Select Role</option>
-                          <option value="">Option</option>
-                          <option value="">Option 2</option>
-                          <option value="">Option 3</option>
-                        </select>
-                      </div>
-                    </div>
-                  </div>
+                  <SelectField
+                    label="Select Role"
+                    options={[
+                      { label: "Option", value: "Option" },
+                      { label: "Option 1", value: "Option 1" },
+                      { label: "Option 2", value: "Option 2" },
+                    ]}
+                  />
                   {/* Email */}
                   <div className={editUserStyle.inputMainContainer}>
                     <div className={editUserStyle.inputContainer}>

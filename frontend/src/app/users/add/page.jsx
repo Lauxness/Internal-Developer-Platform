@@ -3,7 +3,7 @@ import TopHeader from "@/app/components/topHeader/TopHeader";
 import globalStyle from "../../globalStyle.module.css";
 import addUserStyle from "./styles.module.css";
 import TextField from "@/app/components/fields/textfield";
-
+import SelectField from "@/app/components/select/SelectField";
 const page = () => {
   return (
     <div className={globalStyle.section}>
@@ -30,24 +30,14 @@ const page = () => {
                 {/* Input fields */}
                 <form className={addUserStyle.fields}>
                   {/* Role and Dropdown */}
-                  <div className={addUserStyle.selectRoleContainer}>
-                    <div className={addUserStyle.inputContainer}>
-                      <div className={addUserStyle.label}>
-                        <p>Role</p>
-                      </div>
-                      <div className={addUserStyle.inputField}>
-                        <select
-                          name="role"
-                          className={addUserStyle.selectField}
-                        >
-                          <option value="">Select Role</option>
-                          <option value="">Option</option>
-                          <option value="">Option 2</option>
-                          <option value="">Option 3</option>
-                        </select>
-                      </div>
-                    </div>
-                  </div>
+                  <SelectField
+                    label="Select Role"
+                    options={[
+                      { label: "Option", value: "Option" },
+                      { label: "Option 1", value: "Option 1" },
+                      { label: "Option 2", value: "Option 2" },
+                    ]}
+                  />
                   {/* Email */}
                   <div className={addUserStyle.inputMainContainer}>
                     <div className={addUserStyle.inputContainer}>
