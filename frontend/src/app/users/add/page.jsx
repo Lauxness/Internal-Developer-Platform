@@ -14,6 +14,7 @@ const page = () => {
             cancelButtonText="Cancel"
             topbarTitle="Add User"
             state="add"
+            requiredButtons={["title", "save"]}
           />
           <div className={addUserStyle.addUserContainer}>
             {/* Input fields Container  */}

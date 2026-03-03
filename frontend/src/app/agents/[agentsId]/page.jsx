@@ -23,6 +23,7 @@ const Page = () => {
             cancelButtonText="Cancel"
             topbarTitle="Update Agent"
             state="add"
+            requiredButtons={["update", "title"]}
           />
           {/* Create agent Container */}
           <div className={createAgentStyle.createAgentContainer}>

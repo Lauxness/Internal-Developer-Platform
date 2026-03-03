@@ -36,8 +36,11 @@ const UsersPage = () => {
       <SuccessToast message="New User added successfully" />
       <div className={globalStyle.mainContainer}>
         <div className={globalStyle.container}>
-          <TopHeader buttonText="Add User" topbarTitle="Users" />
-          {/* Users Table */}
+          <TopHeader
+            buttonText="Add User"
+            topbarTitle="Users"
+            requiredButtons={["title", "add", "search"]}
+          />
           <div className={styles.tableContainer}>
             <table className={styles.table}>
               <thead className={styles.tableHeader}>

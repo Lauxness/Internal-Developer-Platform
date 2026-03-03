@@ -4,8 +4,8 @@ import AddIcon from "../../icons/add";
 const PrimaryButton = (props) => {
   return (
     <button className={styles.button} {...props}>
-      <AddIcon width={20} height={20} />
-      Add
+      {props?.icon}
+      {props.text}
     </button>
   );
 };
