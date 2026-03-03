@@ -99,6 +99,13 @@ const AddProject = () => {
               topbarTitle="Services"
               trigger={setTriggerAddServicesModal}
               triggerState={triggerAddServicesModal}
+              requiredButtons={[
+                "title",
+                "back",
+                "add-services",
+                "search",
+                "services-drop-down",
+              ]}
             />
             <div className={styles.tableContainer}>
               <table className={styles.table}>

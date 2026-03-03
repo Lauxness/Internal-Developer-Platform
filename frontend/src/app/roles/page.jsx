@@ -49,7 +49,11 @@ const RolesPage = () => {
       <SuccessToast message="New Role added successfully!" />
       <div className={globalStyle.mainContainer}>
         <div className={globalStyle.container}>
-          <TopHeader buttonText="Add Role" topbarTitle="Roles" />
+          <TopHeader
+            buttonText="Add Role"
+            topbarTitle="Roles"
+            requiredButtons={["title", "add", "search"]}
+          />
           {/* Users Table */}
           <div className={styles.tableContainer}>
             <table className={styles.table}>

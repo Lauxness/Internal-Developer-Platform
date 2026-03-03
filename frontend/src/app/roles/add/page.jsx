@@ -14,6 +14,7 @@ const page = () => {
             cancelButtonText="Cancel"
             topbarTitle="Add Role"
             state="add"
+            requiredButtons={["title", "save"]}
           />
           <div className={addRoleStyle.addUserContainer}>
             {/* Input fields Container  */}

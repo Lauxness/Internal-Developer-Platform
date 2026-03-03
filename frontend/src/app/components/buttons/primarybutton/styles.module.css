@@ -1,14 +1,14 @@
 .button {
   display: flex;
-  padding: 8px 24px;
+  padding: 7px 15px;
   justify-content: center;
   align-items: center;
-  gap: 8px;
-  font-family: inter;
+  gap: 10px;
+  border-radius: 6px;
   border-radius: 6px;
   border: 0.5px solid #8187ff;
   background: rgba(83, 89, 242, 0.25);
-  color: #fff;
+  color: white;
   font-size: 16px;
   font-style: normal;
   font-weight: 500;

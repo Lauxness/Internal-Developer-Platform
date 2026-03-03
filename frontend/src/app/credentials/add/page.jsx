@@ -38,6 +38,7 @@ const Page = () => {
             cancelButtonText="Cancel"
             topbarTitle="Create Credential"
             state="add"
+            requiredButtons={["title", "save"]}
           />
           {/* Create Crediantial Container */}
           <div className={createCredStyle.createCredContainer}>
