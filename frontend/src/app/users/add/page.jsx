@@ -4,6 +4,7 @@ import globalStyle from "../../globalStyle.module.css";
 import addUserStyle from "./styles.module.css";
 import TextField from "@/app/components/fields/textfield";
 import SelectField from "@/app/components/select/SelectField";
+import Permissions from "@/app/components/permissions/Permissions";
 const page = () => {
   return (
     <div className={globalStyle.section}>
@@ -68,46 +69,7 @@ const page = () => {
               </div>
 
               {/* Permissions */}
-              <div className={addUserStyle.userPermissions}>
-                {/* Add permissions */}
-                <div className={addUserStyle.permissionsContainer}>
-                  {/* Header */}
-                  <div className={addUserStyle.permissionsHeader}>
-                    <p>Permissions</p>
-                    <div className={addUserStyle.svgContainer}>
-                      <div>
-                        <svg
-                          xmlns="http://www.w3.org/2000/svg"
-                          width={24}
-                          height={24}
-                          viewBox="0 0 24 24"
-                          fill="none"
-                        >
-                          <path
-                            d="M12 5.29199V18.7087"
-                            stroke="#333649"
-                            strokeWidth={2}
-                            strokeLinecap="round"
-                            strokeLinejoin="round"
-                          />
-                          <path
-                            d="M5.29102 12H18.7077"
-                            stroke="#333649"
-                            strokeWidth={2}
-                            strokeLinecap="round"
-                            strokeLinejoin="round"
-                          />
-                        </svg>
-                      </div>
-                    </div>
-                  </div>
-
-                  {/* State text (static) */}
-                  <div className={addUserStyle.permissionDefaultState}>
-                    <p>No permission added yet</p>
-                  </div>
-                </div>
-              </div>
+              <Permissions />
             </div>
           </div>
         </div>
