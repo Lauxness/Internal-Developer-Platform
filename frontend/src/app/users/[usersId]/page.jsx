@@ -97,8 +97,10 @@ const Page = () => {
               {/* Permissions */}
               <div className={editUserStyle.userPermissions}>
                 {/* Add permissions */}
+                <div className={editUserStyle.imanginaryDiv}></div>
                 <div className={editUserStyle.permissionsContainer}>
                   {/* Header */}
+
                   <div className={editUserStyle.permissionsHeader}>
                     <p>Permissions</p>
                     <div className={editUserStyle.svgContainer}>
