@@ -16,6 +16,7 @@ const AddProject = () => {
             cancelButtonText="Cancel"
             state="add"
             topbarTitle="Create New Project"
+            requiredButtons={["title", "save"]}
           />
           <div className={styles.contentContainer}>
             <TopToolTip />
