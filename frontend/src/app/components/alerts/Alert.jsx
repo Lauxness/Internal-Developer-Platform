@@ -1,6 +1,8 @@
 import React, { useState } from "react";
 import styles from "./styles.module.css";
 import BoxedCheckIcon from "../icons/boxedCheck";
+import SecondaryButton from "../buttons/secondaryButton/SecondaryButton";
+import PrimaryButton from "../buttons/primarybutton/PrimaryButton";
 const Alert = (props) => {
   const [hide, setHide] = useState(false);
   const handleHide = () => {
@@ -27,8 +29,8 @@ const Alert = (props) => {
           </p>
         </div>
         <div className={styles.actionButtons}>
-          <button onClick={handleHide}>Confirm</button>
-          <button onClick={handleHide}>Cancel</button>
+          <PrimaryButton text="Confirm" onClick={handleHide} />
+          <SecondaryButton text="Cancel" onClick={handleHide} />
         </div>
       </div>
     </div>

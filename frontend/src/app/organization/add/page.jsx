@@ -13,8 +13,8 @@ const AddCredentials = () => {
           <TopHeader
             buttonText="Save"
             cancelButtonText="Cancel"
-            state="add"
             topbarTitle="Create New Organization"
+            requiredButtons={["title", "save"]}
           />
           <div className={styles.contentContainer}>
             <TopToolTip />
