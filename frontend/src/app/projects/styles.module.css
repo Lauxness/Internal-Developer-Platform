@@ -63,27 +63,7 @@
   gap: 10px;
   align-self: stretch;
 }
-.iconButton {
-  display: flex;
-  padding: 6px;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  flex-shrink: 0;
-  aspect-ratio: 1/1;
-  background-color: rgba(255, 255, 255, 0);
-  outline: none;
-  border: 1px solid #959aff00;
-  cursor: pointer;
-  border-radius: 50%;
-}
-.iconButton:hover {
-  border: 1px solid #959aff;
-  background: linear-gradient(180deg, #696b95 0%, #20202d 100%);
-}
-.iconButton:hover path {
-  stroke: white;
-}
+
 .used {
   color: #50d85f;
   font-family: Inter;
