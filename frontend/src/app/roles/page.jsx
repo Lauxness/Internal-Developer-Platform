@@ -8,6 +8,7 @@ import { useRouter } from "next/navigation";
 import ViewIcon from "../components/icons/view";
 import DeleteIcon from "../components/icons/delete";
 import SuccessToast from "../components/toast/success/successToast";
+import ActionButton from "../components/actionButton/ActionButton";
 
 const RolesPage = () => {
   const router = useRouter();
@@ -78,12 +79,8 @@ const RolesPage = () => {
                       <td>{role.permissions}</td>
                       <td>
                         <div className={styles.tableActions}>
-                          <button className={styles.viewBtn}>
-                            <ViewIcon />
-                          </button>
-                          <button className={styles.deleteBtn}>
-                            <DeleteIcon />
-                          </button>
+                          <ActionButton icon={<ViewIcon />} />
+                          <ActionButton icon={<DeleteIcon />} />
                         </div>
                       </td>
                     </tr>
