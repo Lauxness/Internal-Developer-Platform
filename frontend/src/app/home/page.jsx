@@ -86,7 +86,9 @@ const HomePage = () => {
                     strokeLinejoin="round"
                   />
                 </svg>
-                <p>Connected to https://isaac.dev.onecoopbank.com</p>
+                <p>
+                  Connected to <a href="#">https://isaac.dev.onecoopbank.com</a>
+                </p>
               </div>
             </div>
           </div>
