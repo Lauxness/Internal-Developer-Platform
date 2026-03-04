@@ -38,6 +38,7 @@ const TopHeader = (props) => {
         <Alert
           setTriggerAlert={setTriggerAlert}
           onClick={() => setEditState(true)}
+          title={props.topbarTitle}
         />
       )}
       <div className={styles.container}>
