@@ -6,6 +6,7 @@
   align-self: stretch;
   background: #21232f;
   transition: all 0.15s;
+  position: relative;
 }
 .title {
   display: flex;
