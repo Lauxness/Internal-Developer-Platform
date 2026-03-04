@@ -6,7 +6,7 @@ import CloseIcon from "../icons/close";
 import CheckedIcon from "../icons/switchIcons/checked";
 import UnCheckedIcon from "../icons/switchIcons/unchecked";
 
-const CustomCheckbox = ({ checked, onChange, id }) => {
+const CustomCheckbox = ({ checked, setChecked, id, ...props }) => {
   const [isChecked, setIsChecked] = useState(false);
   return (
     <>
@@ -17,8 +17,9 @@ const CustomCheckbox = ({ checked, onChange, id }) => {
         checked={checked}
         onChange={() => {
           setIsChecked(!isChecked);
-          onChange;
+          setChecked();
         }}
+        {...props}
       />
 
       <label htmlFor={id} className={styles.switch}>

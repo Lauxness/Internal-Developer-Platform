@@ -151,3 +151,32 @@
 .iconButton:hover path {
   stroke: white;
 }
+.imageText {
+  transition: all 0.15s;
+  position: relative;
+}
+.tableContainer > .imageText {
+  padding: 0px;
+}
+.imageText > div {
+  display: flex;
+  padding: 4px 8px;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  position: absolute;
+  right: 50%;
+  top: 50%;
+  transform: translateX(50%) translateY(-50%);
+  border-radius: 100px;
+  background: #fff;
+  box-shadow: 0 0 10px 0 #000;
+  color: black;
+  opacity: 0;
+}
+.imageText > p {
+  height: 100%;
+}
+.imageText:hover > div {
+  opacity: 1;
+}

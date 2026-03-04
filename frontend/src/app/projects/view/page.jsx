@@ -5,6 +5,7 @@ import TopHeader from "@/app/components/topHeader/TopHeader";
 import styles from "./styles.module.css";
 import AddServicesModal from "./AddServicesModal/AddServicesModal";
 import { useRouter, usePathname } from "next/navigation";
+import CopyIcon from "@/app/components/icons/copy";
 const AddProject = () => {
   const [triggerAddServicesModal, setTriggerAddServicesModal] = useState(false);
   const router = useRouter();
@@ -270,7 +271,13 @@ const AddProject = () => {
                             </div>
                           </div>
                         </td>
-                        <td>{services.image}</td>
+                        <td className={styles.imageText}>
+                          <div>
+                            <CopyIcon />
+                            <p>Copy</p>
+                          </div>
+                          <p> {services.image}</p>
+                        </td>
                         <td>{services.ingress}</td>
                         <td>{services.ports}</td>
                         <td>
