@@ -169,7 +169,7 @@ const ProjectsPage = () => {
 
   return (
     <div className={globalStyle.section}>
-      <SuccessToast message="Project successfully added!" />
+      <SuccessToast message="New Project added successfully!" />
       <div className={globalStyle.mainContainer}>
         <div className={globalStyle.container}>
           <TopHeader
