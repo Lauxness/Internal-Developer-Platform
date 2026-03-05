@@ -65,7 +65,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 16px;
+  gap: 8px;
   align-self: stretch;
 }
 .fieldsCreateNew > div:nth-child(1) {
@@ -98,30 +98,7 @@
 .resourceFields > div > div p > span {
   color: #85869b;
 }
-.fieldsCreateNew > div > div input,
-.fieldsCreateNew > div > div select,
-.resourceFields > div > div input,
-.resourceFields > div > div select {
-  display: flex;
-  padding: 12px;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 10px;
-  align-self: stretch;
-  border-radius: 4px;
-  border: 1px solid #4b4f6d;
-  background-color: transparent;
-  color: white;
-  font-size: 16px;
-  font-style: normal;
-  font-weight: 400;
-  line-height: normal;
-  letter-spacing: 0.16px;
-}
-.fieldsCreateNew > div > div input::placeholder,
-.resourceFields > div > div input::placeholder {
-  color: #85869b;
-}
+
 .repositoryForm {
   display: flex;
   padding: 12px;

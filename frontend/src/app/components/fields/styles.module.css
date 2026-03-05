@@ -51,7 +51,9 @@
   border: 1px solid #616583;
   color: #85869b;
   cursor: not-allowed;
-
   pointer-events: none;
   user-select: none;
+}
+.input:invalid {
+  border: 1px solid #b43939;
 }

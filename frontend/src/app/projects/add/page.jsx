@@ -6,6 +6,7 @@ import TopToolTip from "@/app/components/topToolTip/TopToolTip";
 import TextField from "@/app/components/fields/textfield";
 import SelectField from "@/app/components/select/SelectField";
 import WarningIcon from "@/app/components/icons/warning";
+import Prompts from "@/app/components/prompts/Prompts";
 const AddProject = () => {
   return (
     <div className={globalStyle.section}>
@@ -20,7 +21,7 @@ const AddProject = () => {
           />
           <div className={styles.contentContainer}>
             <TopToolTip />
-            <div className={styles.createProjectFormContainer}>
+            <form className={styles.createProjectFormContainer} id="form">
               <div className={styles.inputGroup}>
                 <div className={styles.label}>
                   <p>
@@ -28,11 +29,8 @@ const AddProject = () => {
                   </p>
                 </div>
                 <div className={styles.inputField}>
-                  <TextField placeHolder="Enter project name" />
-                  <div className={styles.prompts}>
-                    <WarningIcon />
-                    <p>The name is already in used. You can try another.</p>
-                  </div>
+                  <TextField placeHolder="Enter project name" required />
+                  <Prompts show={true} />
                 </div>
               </div>
               <div className={styles.inputGroup}>
@@ -42,7 +40,7 @@ const AddProject = () => {
                   </p>
                 </div>
                 <div className={styles.inputField}>
-                  <TextField placeHolder="Version" />
+                  <TextField placeHolder="Version" required />
                 </div>
               </div>
               <div className={styles.inputGroup}>
@@ -79,7 +77,7 @@ const AddProject = () => {
                   />
                 </div>
               </div>
-            </div>
+            </form>
           </div>
         </div>
       </div>
