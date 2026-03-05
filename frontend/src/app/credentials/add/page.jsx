@@ -6,8 +6,18 @@ import createCredStyle from "./styles.module.css";
 import TopToolTip from "@/app/components/topToolTip/TopToolTip";
 import TextField from "@/app/components/fields/textfield";
 import Prompts from "@/app/components/prompts/Prompts";
+import useRoleForm from "@/app/hooks/useRolesForm";
+import Alert from "@/app/components/alerts/Alert";
 
 const Page = () => {
+  const {
+    register,
+    handleSubmit,
+    errors,
+    onSubmit,
+    triggerAlert,
+    setTriggerAlert,
+  } = useRoleForm();
   const [selectedFile, setSelectedFile] = useState(null);
   // Click
   const handleFileChange = (e) => {
@@ -31,6 +41,13 @@ const Page = () => {
   };
   return (
     <div className={globalStyle.section}>
+      {triggerAlert && (
+        <Alert
+          setTriggerAlert={setTriggerAlert}
+          onClick={() => setEditState(true)}
+          title="Create Credential"
+        />
+      )}
       <div className={globalStyle.mainContainer}>
         <div className={globalStyle.container}>
           <TopHeader
@@ -43,16 +60,24 @@ const Page = () => {
           {/* Create Crediantial Container */}
           <div className={createCredStyle.createCredContainer}>
             <TopToolTip />
-            <div className={createCredStyle.inputFieldContainer}>
+            <form
+              className={createCredStyle.inputFieldContainer}
+              id="form"
+              onSubmit={handleSubmit(onSubmit)}
+            >
               {/* Project Name Input Container */}
               <div className={createCredStyle.projectName}>
                 <div className={createCredStyle.label}>
                   <p className={createCredStyle.labelTxt}>Project Name</p>
-                  {/* <p className={createCredStyle.required}>*</p> */}
+                  <p className={createCredStyle.required}>*</p>
                 </div>
                 {/* Content */}
                 <div className={createCredStyle.credInputField}>
-                  <TextField placeHolder="Enter Credential Name" />
+                  <TextField
+                    placeHolder="Enter Credential Name"
+                    {...register("projectName", { required: true })}
+                    hasError={!!errors.projectName}
+                  />
                   <Prompts show={false} />
                 </div>
               </div>
@@ -62,7 +87,7 @@ const Page = () => {
                 <div className={createCredStyle.label}>
                   <p>Upload File</p>
                   {/* Optional or Required */}
-                  {/* <p className={createCredStyle.optionalTxt}>(Optional)</p> */}{" "}
+                  <p className={createCredStyle.optionalTxt}>(Optional)</p>{" "}
                 </div>
                 {/* Upload File */}
                 <label
@@ -92,7 +117,7 @@ const Page = () => {
                   )}
                 </label>
               </div>
-            </div>
+            </form>
           </div>
         </div>
       </div>
