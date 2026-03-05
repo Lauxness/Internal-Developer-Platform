@@ -9,7 +9,7 @@ import Prompts from "@/app/components/prompts/Prompts";
 import useRoleForm from "@/app/hooks/useRolesForm";
 import Alert from "@/app/components/alerts/Alert";
 
-const Page = () => {
+const AddCredentialPage = () => {
   const {
     register,
     handleSubmit,
@@ -125,4 +125,4 @@ const Page = () => {
   );
 };
 
-export default Page;
+export default AddCredentialPage;

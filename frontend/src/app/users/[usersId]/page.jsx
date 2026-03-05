@@ -8,7 +8,7 @@ import TextField from "@/app/components/fields/textfield";
 import SelectField from "@/app/components/select/SelectField";
 import Permissions from "@/app/components/permissions/Permissions";
 
-const Page = () => {
+const ViewUserPage = () => {
   const sampleData = [
     { permission: "organization.delete" },
     { permission: "user.create" },
@@ -104,4 +104,4 @@ const Page = () => {
   );
 };
 
-export default Page;
+export default ViewUserPage;
