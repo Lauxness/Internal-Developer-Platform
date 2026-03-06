@@ -17,7 +17,7 @@ const Alert = (props) => {
     setHide(true);
     setTimeout(() => {
       props.setTriggerAlert(false);
-      props?.setEditState(false);
+      props?.setEditState?.(false);
     }, 250);
   };
   return (
