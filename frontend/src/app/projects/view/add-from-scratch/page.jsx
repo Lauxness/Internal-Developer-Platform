@@ -46,7 +46,7 @@ const AddServices = () => {
         <Alert
           setTriggerAlert={setTriggerAlert}
           onClick={() => setEditState(true)}
-          title="Add User"
+          title="Create New Service"
         />
       )}
       {triggerAddVariable && (
@@ -313,9 +313,8 @@ const AddServices = () => {
                               disabled={disableLiveness}
                               {...register("livenessPath", {
                                 required:
-                                  livenessPort.trim() !== "" && !disableLiveness
-                                    ? false
-                                    : true,
+                                  livenessPort.trim() !== "" &&
+                                  !disableLiveness,
                               })}
                               hasError={!!errors.livenessPath}
                             />
@@ -327,7 +326,8 @@ const AddServices = () => {
                               disabled={disableLiveness}
                               {...register("livenessPort", {
                                 required:
-                                  livenessPath.trim() === "" ? false : true,
+                                  livenessPath.trim() !== "" &&
+                                  !disableLiveness,
                               })}
                               hasError={!!errors.livenessPort}
                             />
