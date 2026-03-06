@@ -24,12 +24,18 @@ const Alert = (props) => {
         </div>
         <div className={styles.alertBody}>
           <p>
-            You are about to add a new record. Please review the details before
-            continuing. Do you want to proceed?
+            {props?.body ||
+              " You are about to add a new record. Please review the details before continuing. Do you want to proceed?"}
           </p>
         </div>
         <div className={styles.actionButtons}>
-          <PrimaryButton text="Confirm" onClick={handleHide} />
+          <PrimaryButton
+            text="Confirm"
+            onClick={() => {
+              props?.setEditState(false);
+              handleHide();
+            }}
+          />
           <SecondaryButton text="Cancel" onClick={handleHide} />
         </div>
       </div>

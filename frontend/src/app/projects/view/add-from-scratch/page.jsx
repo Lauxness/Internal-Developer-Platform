@@ -219,7 +219,8 @@ const AddServices = () => {
                               placeHolder="1"
                               disabled={disableScaling}
                               {...register("minPods", {
-                                required: maxPods.trim() === "" ? false : true,
+                                required:
+                                  maxPods.trim() !== "" && !disableScaling,
                               })}
                               hasError={!!errors.minPods}
                             />
@@ -230,7 +231,8 @@ const AddServices = () => {
                               placeHolder="1"
                               disabled={disableScaling}
                               {...register("maxPods", {
-                                required: minPods.trim() === "" ? false : true,
+                                required:
+                                  minPods.trim() !== "" && !disableScaling,
                               })}
                               hasError={!!errors.maxPods}
                             />
@@ -264,7 +266,8 @@ const AddServices = () => {
                               disabled={disableReadiness}
                               {...register("readinessPath", {
                                 required:
-                                  readinessPort.trim() === "" ? false : true,
+                                  readinessPort.trim() !== "" &&
+                                  !disableReadiness,
                               })}
                               hasError={!!errors.readinessPath}
                             />
@@ -276,7 +279,8 @@ const AddServices = () => {
                               disabled={disableReadiness}
                               {...register("readinessPort", {
                                 required:
-                                  readinessPath.trim() === "" ? false : true,
+                                  readinessPath.trim() !== "" &&
+                                  !disableReadiness,
                               })}
                               hasError={!!errors.readinessPort}
                             />
@@ -309,7 +313,9 @@ const AddServices = () => {
                               disabled={disableLiveness}
                               {...register("livenessPath", {
                                 required:
-                                  livenessPort.trim() === "" ? false : true,
+                                  livenessPort.trim() !== "" && !disableLiveness
+                                    ? false
+                                    : true,
                               })}
                               hasError={!!errors.livenessPath}
                             />
