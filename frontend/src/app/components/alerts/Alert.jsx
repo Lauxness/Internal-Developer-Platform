@@ -9,6 +9,9 @@ const Alert = (props) => {
     setHide(true);
     setTimeout(() => {
       props.setTriggerAlert(false);
+      if (props?.editState) {
+        props?.setEditState(false);
+      }
     }, 250);
   };
   return (
@@ -32,7 +35,6 @@ const Alert = (props) => {
           <PrimaryButton
             text="Confirm"
             onClick={() => {
-              props?.setEditState(false);
               handleHide();
             }}
           />

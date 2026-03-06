@@ -40,6 +40,7 @@ const TopHeader = (props) => {
           setEditState={setEditState}
           title={!editState ? props.topbarTitle : "Save Changes"}
           body="You are about to save the changes. Do you want to continue?"
+          editState={editState}
         />
       )}
       <div className={styles.container}>
