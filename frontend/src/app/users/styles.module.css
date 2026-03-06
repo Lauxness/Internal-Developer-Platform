@@ -50,6 +50,7 @@
 
 .tableBody tr {
   border-bottom: 1px solid rgba(129, 135, 255, 0);
+  cursor: pointer;
 }
 .tableBody tr:hover {
   border-bottom: 1px solid rgba(129, 135, 255, 0.25);
