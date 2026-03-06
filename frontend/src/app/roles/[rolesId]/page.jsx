@@ -5,7 +5,7 @@ import editRoleStyle from "./styles.module.css";
 import TextField from "@/app/components/fields/textfield";
 import Permissions from "@/app/components/permissions/Permissions";
 
-const page = () => {
+const ViewRolePage = () => {
   const sampleData = [
     { permission: "organization.delete" },
     { permission: "user.create" },
@@ -86,4 +86,4 @@ const page = () => {
   );
 };
 
-export default page;
+export default ViewRolePage;
