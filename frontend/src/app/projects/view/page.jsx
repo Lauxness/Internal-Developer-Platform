@@ -116,7 +116,7 @@ const AddProject = () => {
                     <th>Version</th>
                     <th>Health</th>
                     <th>Status</th>
-                    <th width="15%">Image</th>
+                    <th width="10%">Image</th>
                     <th>Ingress</th>
                     <th>Port</th>
                     <th>Actions</th>

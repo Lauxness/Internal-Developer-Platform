@@ -19,7 +19,7 @@
 }
 
 .tableContainer > table > thead > tr > th {
-  text-wrap: nowrap;
+  text-wrap: wrap;
 }
 
 .tableContainer > table > thead > tr > th,
@@ -36,7 +36,7 @@
 .tableContainer > table > tbody > tr > td {
   color: #eeeffd;
   font-family: Inter;
-  font-size: 13px;
+  font-size: var(--table-font-size);
   font-style: normal;
   font-weight: 500;
   line-height: normal;
@@ -52,7 +52,7 @@
 .tableContainer > table > thead > tr > th {
   color: #85869b;
   font-family: Inter;
-  font-size: 13px;
+  font-size: var(--table-font-size);
   font-style: normal;
   font-weight: 500;
   line-height: normal;
@@ -67,7 +67,8 @@
 .used {
   color: #50d85f;
   font-family: Inter;
-  font-size: 13px;
+
+  font-size: var(--table-font-size);
   font-style: normal;
   font-weight: 500;
   line-height: normal;
@@ -75,8 +76,20 @@
 .limit {
   color: #85869b;
   font-family: Inter;
-  font-size: 13px;
+
+  font-size: var(--table-font-size);
   font-style: normal;
   font-weight: 500;
   line-height: normal;
+}
+.cardContainer {
+  display: flex;
+  padding: 0 16px;
+  padding-bottom: 50px;
+  height: calc(100vh - 170px);
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  align-self: stretch;
+  overflow: auto;
 }

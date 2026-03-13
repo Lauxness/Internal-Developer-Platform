@@ -1,13 +1,16 @@
-"use-client";
-import React from "react";
+"use client";
+import React, { useEffect, useState } from "react";
 import styles from "./styles.module.css";
 import TopHeader from "../components/topHeader/TopHeader";
 import globalStyle from "../globalStyle.module.css";
 import SuccessToast from "../components/toast/success/successToast";
 import DeleteIcon from "../components/icons/delete";
 import ActionButton from "../components/actionButton/ActionButton";
+import Card from "./card/Card";
+import useIsMobile from "../hooks/useIsMobile";
 
 const OrganizationPage = () => {
+  const isMobile = useIsMobile();
   const sampleData = [
     {
       organizationName: "Project Moonshot Inc.",
@@ -64,33 +67,45 @@ const OrganizationPage = () => {
             topbarTitle="Organization"
             requiredButtons={["title", "add", "search"]}
           />
-          <div className={styles.tableContainer}>
-            <table className={styles.table}>
-              <thead>
-                <tr>
-                  <th width="45%">Organization Name</th>
-                  <th width="45%">Date Created</th>
-                  <th width="10%"></th>
-                </tr>
-              </thead>
+          {isMobile ? (
+            <div className={styles.cardContainer}>
+              <Card />
+              <Card />
+              <Card />
+              <Card />
+              <Card />
+              <Card />
+              <Card />
+            </div>
+          ) : (
+            <div className={styles.tableContainer}>
+              <table className={styles.table}>
+                <thead>
+                  <tr>
+                    <th width="45%">Organization Name</th>
+                    <th width="45%">Date Created</th>
+                    <th width="10%"></th>
+                  </tr>
+                </thead>
 
-              <tbody>
-                {sampleData.map((org, index) => {
-                  return (
-                    <tr key={index}>
-                      <td>{org.organizationName}</td>
-                      <td>{org.dateCreated}</td>
-                      <td className={styles.actions}>
-                        <div>
-                          <ActionButton icon={<DeleteIcon />} />
-                        </div>
-                      </td>
-                    </tr>
-                  );
-                })}
-              </tbody>
-            </table>
-          </div>
+                <tbody>
+                  {sampleData.map((org, index) => {
+                    return (
+                      <tr key={index}>
+                        <td>{org.organizationName}</td>
+                        <td>{org.dateCreated}</td>
+                        <td className={styles.actions}>
+                          <div>
+                            <ActionButton icon={<DeleteIcon />} />
+                          </div>
+                        </td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </div>
+          )}
         </div>
       </div>
     </div>

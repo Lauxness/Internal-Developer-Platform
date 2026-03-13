@@ -18,7 +18,8 @@
   text-wrap: nowrap;
   color: #85869b;
   font-family: Inter;
-  font-size: 13px;
+  z-index: 5;
+  font-size: var(--table-font-size);
   font-style: normal;
   font-weight: 500;
   line-height: normal;
@@ -39,7 +40,8 @@
   color: #eeeffd;
   font-family: Inter;
   overflow-wrap: anywhere;
-  font-size: 13px;
+
+  font-size: var(--table-font-size);
   font-style: normal;
   font-weight: 500;
   line-height: normal;
@@ -56,8 +58,9 @@
 .servicesHealth,
 .servicesStatus {
   display: flex;
-  align-items: center;
+  align-items: start;
   gap: 4px;
+  width: 100%;
   align-self: stretch;
 }
 .servicesHealth > div,
@@ -128,6 +131,7 @@
   display: flex;
   align-items: center;
   gap: 10px;
+
   align-self: stretch;
 }
 .iconButton {

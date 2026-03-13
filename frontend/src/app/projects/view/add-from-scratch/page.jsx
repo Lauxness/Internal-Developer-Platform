@@ -17,7 +17,7 @@ const AddServices = () => {
   const [triggerVariableDropDown, setTriggerVariableDropDown] = useState(false);
   const [triggerAddVariable, setTriggerAddVariable] = useState(false);
   const [triggerAddVolume, setTriggerAddVolume] = useState(false);
-  const [triggeAddConfigMap, setTriggerAddConfigMap] = useState(false);
+  const [triggerAddConfigMap, setTriggerAddConfigMap] = useState(false);
 
   const {
     register,
@@ -55,7 +55,7 @@ const AddServices = () => {
       {triggerAddVolume && (
         <AddVolumeModal setTriggerAddVolume={setTriggerAddVolume} />
       )}
-      {triggeAddConfigMap && (
+      {triggerAddConfigMap && (
         <AddConfigMapModal setTriggerAddConfigMap={setTriggerAddConfigMap} />
       )}
       <div className={globalStyle.mainContainer}>

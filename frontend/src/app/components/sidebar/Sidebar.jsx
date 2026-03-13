@@ -1,5 +1,5 @@
 "use client";
-import React from "react";
+import React, { useState } from "react";
 import styles from "./styles.module.css";
 
 import { usePathname, useRouter } from "next/navigation";
@@ -15,6 +15,7 @@ import LogoIcon from "../icons/logo";
 
 const Sidebar = () => {
   const router = useRouter();
+  const [isCollapsed, setIsCollapsed] = useState(false);
   const navToHome = () => {
     router.push("/home");
   };
@@ -40,15 +41,19 @@ const Sidebar = () => {
   const pathname = usePathname();
   console.log(pathname);
   return (
-    <div className={styles.mainContainer}>
+    <div
+      className={`${styles.mainContainer} ${isCollapsed ? styles.collapsed : ""}`}
+    >
       <div className={styles.topContainer}>
         {/* Logo Container */}
         <div className={styles.logoContainer}>
           <div>
             <div className={styles.logoIconContainer}>
-              <LogoIcon />
+              <LogoIcon onClick={() => setIsCollapsed(!isCollapsed)} />
             </div>
-            <div className={styles.logoDescription}>
+            <div
+              className={`${styles.logoDescription} ${styles.label} ${isCollapsed ? styles.noDisplay : styles.blockDisplay}`}
+            >
               <p>Internal Developer Platform</p>
               <p>By Project Moonshot Inc.</p>
             </div>
@@ -61,49 +66,77 @@ const Sidebar = () => {
             onClick={navToHome}
           >
             <HomeIcon />
-            <p>Home</p>
+            <p
+              className={`${styles.label} ${isCollapsed ? styles.noDisplay : styles.blockDisplay}`}
+            >
+              Home
+            </p>
           </div>
           <div
             className={`${styles.nav} ${pathname.includes("/organization") ? styles.active : ""}`}
             onClick={navToOrganization}
           >
             <OrganizationIcon />
-            <p>Organization</p>
+            <p
+              className={`${styles.label} ${isCollapsed ? styles.noDisplay : styles.blockDisplay}`}
+            >
+              Organization
+            </p>
           </div>
           <div
             onClick={navToProject}
             className={`${styles.nav} ${pathname.includes("/projects") ? styles.active : ""}`}
           >
             <ProjectIcon />
-            <p>Project</p>
+            <p
+              className={`${styles.label} ${isCollapsed ? styles.noDisplay : styles.blockDisplay}`}
+            >
+              Project
+            </p>
           </div>
           <div
             onClick={navToUsers}
             className={`${styles.nav} ${pathname.includes("/users") ? styles.active : ""}`}
           >
             <UserIcon />
-            <p>Users</p>
+            <p
+              className={`${styles.label} ${isCollapsed ? styles.noDisplay : styles.blockDisplay}`}
+            >
+              Users
+            </p>
           </div>
           <div
             onClick={navToRoles}
             className={`${styles.nav} ${pathname.includes("/roles") ? styles.active : ""}`}
           >
             <RolesIcon />
-            <p>Roles</p>
+            <p
+              className={`${styles.label} ${isCollapsed ? styles.noDisplay : styles.blockDisplay}`}
+            >
+              Roles
+            </p>
           </div>
           <div
             onClick={navToCredentials}
             className={`${styles.nav} ${pathname.includes("/credentials") ? styles.active : ""}`}
           >
             <CredentialsIcon />
-            <p>Credentials</p>
+            <p
+              className={`${styles.label} ${isCollapsed ? styles.noDisplay : styles.blockDisplay}`}
+            >
+              Credentials
+            </p>
           </div>
           <div
             onClick={navToAgents}
             className={`${styles.nav} ${pathname.includes("/agents") ? styles.active : ""}`}
           >
             <AgentIcon />
-            <p>Agents</p>
+            <p
+              className={`${styles.label} ${isCollapsed ? styles.noDisplay : styles.blockDisplay}`}
+            >
+              Agents
+            </p>
           </div>
         </div>
       </div>
@@ -111,7 +144,11 @@ const Sidebar = () => {
       <div className={styles.navFooterContainer}>
         <div>
           <div>
-            <p>Download ICTL v3</p>
+            <p
+              className={`${styles.label} ${isCollapsed ? styles.noDisplay : styles.blockDisplay}`}
+            >
+              Download ICTL v3
+            </p>
             <DownloadIcon />
           </div>
         </div>

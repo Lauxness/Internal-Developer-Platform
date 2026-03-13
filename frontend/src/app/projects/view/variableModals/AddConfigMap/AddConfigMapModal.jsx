@@ -69,7 +69,7 @@ const AddConfigMapModal = (props) => {
           </div>
         </div>
         <div className={styles.addButtonContainer}>
-          <PrimaryButton />
+          <PrimaryButton text="  Add " icon={<AddIcon />} />
         </div>
       </div>
     </div>

@@ -1,6 +1,8 @@
 :root {
   --background: #d2d3e0;
   --foreground: #191a24;
+  --table-font-size: 13px;
+  --title-font-size: 24px;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -50,4 +52,14 @@ a {
 ::-webkit-scrollbar-thumb {
   border-radius: 2px;
   background: #34384c;
+}
+@media (max-width: 900px) {
+  :root {
+    --table-font-size: 11px;
+  }
+}
+@media (max-width: 500px) {
+  :root {
+    --title-font-size: 18px;
+  }
 }
