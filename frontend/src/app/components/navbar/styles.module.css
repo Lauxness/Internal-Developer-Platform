@@ -8,3 +8,7 @@
   border-bottom: 1px solid #2c2d3d;
   border-bottom: 1px solid color(display-p3 0.1725 0.1765 0.2353);
 }
+
+/* Mobile */
+@media (max-width: 768px) {
+}

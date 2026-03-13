@@ -20,7 +20,6 @@
   background: #21232f;
   background: color(display-p3 0.1294 0.1373 0.1804);
 }
-
 .nameRole {
   display: flex;
   flex-direction: column;
@@ -69,6 +68,9 @@
   aspect-ratio: 1/1;
   border-radius: 32px;
   background: url(/profile/PROFILE.svg) lightgray 50% / cover no-repeat;
+}
+.ellipsisBtn {
+  display: none;
 }
 
 .dropdownContainer {
@@ -137,4 +139,7 @@
   font-style: normal;
   font-weight: 400;
   line-height: normal;
+}
+/* Mobile */
+@media (max-width: 768px) {
 }
