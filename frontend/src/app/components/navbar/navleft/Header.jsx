@@ -9,22 +9,6 @@ const Header = () => {
       {/* Organization Header */}
       <div className={styles.organizationContainer}>
         <div className={styles.orgContainer}>
-          {/* Burger Button */}
-          {/* <div className={styles.burgerBtn}>
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              width={24}
-              height={24}
-              viewBox="0 0 24 24"
-              fill="none"
-            >
-              <path
-                d="M3 4H21V6H3V4ZM3 11H15V13H3V11ZM3 18H21V20H3V18Z"
-                fill="white"
-                style={{ fillOpacity: 1 }}
-              />
-            </svg>
-          </div> */}
           {/* Logo */}
           <div className={styles.orgLogo}></div>
           <div className={styles.orgName}>

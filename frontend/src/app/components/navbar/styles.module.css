@@ -6,9 +6,31 @@
   align-items: center;
   align-self: stretch;
   border-bottom: 1px solid #2c2d3d;
-  border-bottom: 1px solid color(display-p3 0.1725 0.1765 0.2353);
 }
 
 /* Mobile */
 @media (max-width: 768px) {
+  .mobileHamburger {
+    display: flex;
+    height: 61px;
+    padding-left: 16px;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+  }
+
+  .mobileEllipsis {
+    display: flex;
+    height: 61px;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+  }
+
+  .mainContainer {
+    display: flex;
+    padding: 12px 0px;
+    align-items: center;
+    border-bottom: none;
+  }
 }
