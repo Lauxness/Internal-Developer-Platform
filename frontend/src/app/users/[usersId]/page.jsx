@@ -50,14 +50,17 @@ const ViewUserPage = () => {
                 {/* Input fields */}
                 <form className={editUserStyle.fields}>
                   {/* Role and Dropdown */}
-                  <SelectField
-                    label="Select Role"
-                    options={[
-                      { label: "Option", value: "Option" },
-                      { label: "Option 1", value: "Option 1" },
-                      { label: "Option 2", value: "Option 2" },
-                    ]}
-                  />
+                  <div className={editUserStyle.roleField}>
+                    <p>Role</p>
+                    <SelectField
+                      label="Select Role"
+                      options={[
+                        { label: "Option", value: "Option" },
+                        { label: "Option 1", value: "Option 1" },
+                        { label: "Option 2", value: "Option 2" },
+                      ]}
+                    />
+                  </div>
                   {/* Email */}
                   <div className={editUserStyle.inputMainContainer}>
                     <div className={editUserStyle.inputContainer}>

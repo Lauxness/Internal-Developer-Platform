@@ -99,7 +99,13 @@
   font-weight: 400;
   line-height: normal;
 }
-
+.roleField {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  align-self: stretch;
+}
 .inputField {
   display: flex;
   flex-direction: column;
