@@ -19,16 +19,6 @@
     flex-shrink: 0;
   }
 
-  .mobileEllipsis {
-    display: flex;
-    height: 61px;
-    align-items: center;
-    gap: 10px;
-    padding-right: 10px;
-    flex-shrink: 0;
-    align-self: stretch;
-  }
-
   .mainContainer {
     display: flex;
     padding: 12px 0px;
