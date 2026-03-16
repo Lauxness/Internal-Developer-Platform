@@ -2,7 +2,6 @@ import React, { useState } from "react";
 import EllipsisIcon from "../../icons/ellipsis";
 import ProfileDropdown from "./ProfileDropdown";
 import styles from "./styles.module.css";
-import VerticalEllipsis from "../../icons/verticalEllipsis";
 import useIsMobile from "@/app/hooks/useIsMobile";
 const Profile = () => {
   const isMobile = useIsMobile();
@@ -43,7 +42,7 @@ const Profile = () => {
         {/* Mobile Ellipsis */}
         {isMobile && (
           <div className={styles.mobileEllipsis} onClick={() => setOpen(!open)}>
-            <VerticalEllipsis />
+            <EllipsisIcon style={isMobile ? styles.rotated : ""} />
           </div>
         )}
 
