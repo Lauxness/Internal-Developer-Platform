@@ -11,7 +11,6 @@ const ProfileDropdown = ({ isMobile, user }) => {
       {/* Mobile View */}
       {isMobile && (
         <>
-          {" "}
           <div className={styles.profileBadge}>
             {/* User profile*/}
             <div className={styles.userImgContainer}>
@@ -28,20 +27,22 @@ const ProfileDropdown = ({ isMobile, user }) => {
         </>
       )}
 
-      <div className={styles.settingsBtn}>
-        {/* Icon */}
-        <div className={styles.btn}>
-          <SettingsIcon />
+      <div className={styles.actionButtons}>
+        <div className={styles.settingsBtn}>
+          {/* Icon */}
+          <div className={styles.btn}>
+            <SettingsIcon />
+          </div>
+          <p>Settings</p>
         </div>
-        <p>Settings</p>
-      </div>
-      {/* Logout */}
-      <div className={styles.logoutBtn}>
-        {/* Icon */}
-        <div className={styles.btn}>
-          <LogoutIcon />
+        {/* Logout */}
+        <div className={styles.logoutBtn}>
+          {/* Icon */}
+          <div className={styles.btn}>
+            <LogoutIcon />
+          </div>
+          <p>Logout</p>
         </div>
-        <p>Logout</p>
       </div>
     </div>
   );
