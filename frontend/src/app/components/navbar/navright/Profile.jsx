@@ -41,7 +41,10 @@ const Profile = () => {
 
         {/* Mobile Ellipsis */}
         {isMobile && (
-          <div className={styles.mobileEllipsis} onClick={() => setOpen(!open)}>
+          <div
+            className={`${styles.mobileEllipsis} ${open ? styles.active : ""}`}
+            onClick={() => setOpen(!open)}
+          >
             <EllipsisIcon style={isMobile ? styles.rotated : ""} />
           </div>
         )}
