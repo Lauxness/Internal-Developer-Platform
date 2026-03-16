@@ -12,6 +12,7 @@ import CredentialsIcon from "../icons/credentials";
 import AgentIcon from "../icons/agent";
 import DownloadIcon from "../icons/download";
 import LogoIcon from "../icons/logo";
+import ArrowDownIcon from "../icons/arrowDown";
 
 const Sidebar = () => {
   const router = useRouter();
@@ -39,7 +40,6 @@ const Sidebar = () => {
   };
 
   const pathname = usePathname();
-  console.log(pathname);
   return (
     <div
       className={`${styles.mainContainer} ${isCollapsed ? styles.collapsed : ""}`}
@@ -47,9 +47,17 @@ const Sidebar = () => {
       <div className={styles.topContainer}>
         {/* Logo Container */}
         <div className={styles.logoContainer}>
+          <div
+            className={styles.toggleContainer}
+            onClick={() => setIsCollapsed(!isCollapsed)}
+          >
+            <ArrowDownIcon
+              className={`${styles.arrowIcon} ${isCollapsed ? styles.notToggle : styles.toggle}`}
+            />
+          </div>
           <div>
             <div className={styles.logoIconContainer}>
-              <LogoIcon onClick={() => setIsCollapsed(!isCollapsed)} />
+              <LogoIcon />
             </div>
             <div
               className={`${styles.logoDescription} ${styles.label} ${isCollapsed ? styles.noDisplay : styles.blockDisplay}`}
