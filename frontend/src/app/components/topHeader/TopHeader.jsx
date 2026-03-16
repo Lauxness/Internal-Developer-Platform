@@ -59,13 +59,13 @@ const TopHeader = (props) => {
         <div className={styles.actionBar}>
           {props?.requiredButtons.includes("search") && (
             <div className={styles.searchBarContainer}>
-              <SearchBar />
+              {!isMobile && <SearchBar />}
             </div>
           )}
           {props?.requiredButtons.includes("env") && (
             <div className={styles.mngEnvKeyButton}>
               <EnviromentIcon />
-              <p>Manage Env. Key</p>
+              {!isMobile && <p>Manage Env. Key</p>}
             </div>
           )}
           {props?.requiredButtons.includes("add-services") && (

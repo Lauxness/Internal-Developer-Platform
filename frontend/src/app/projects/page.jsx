@@ -10,6 +10,7 @@ import ViewIcon from "../components/icons/view";
 import ActionButton from "../components/actionButton/ActionButton";
 import useIsMobile from "../hooks/useIsMobile";
 import Card from "./project-card/Card";
+import MobileSearchBar from "../components/mobileSearchBar/MobileSearchBar";
 const ProjectsPage = () => {
   const router = useRouter();
   const isMobile = useIsMobile();
@@ -182,10 +183,10 @@ const ProjectsPage = () => {
           />
           {isMobile ? (
             <div className={styles.cardContainer}>
-              <Card />
-              <Card />
-              <Card />
-              <Card />
+              <MobileSearchBar />
+              {sampleData.map((data, key) => (
+                <Card data={data} key={key} />
+              ))}
             </div>
           ) : (
             <div className={styles.tableContainer}>

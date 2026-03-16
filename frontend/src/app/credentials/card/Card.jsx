@@ -8,11 +8,11 @@ const Card = (props) => {
       <div className={styles.cardDetails}>
         <div className={styles.list}>
           <p>Name</p>
-          <p>mongo tls ca crt</p>
+          <p>{props?.data?.name}</p>
         </div>
         <div className={styles.list}>
           <p>Organization ID</p>
-          <p>67160a5ae69144ff19aafb86</p>
+          <p>{props?.data?.organizationId}</p>
         </div>
       </div>
       <div className={styles.cardAction}>

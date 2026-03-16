@@ -8,6 +8,7 @@ import DeleteIcon from "../components/icons/delete";
 import ActionButton from "../components/actionButton/ActionButton";
 import Card from "./card/Card";
 import useIsMobile from "../hooks/useIsMobile";
+import MobileSearchBar from "../components/mobileSearchBar/MobileSearchBar";
 
 const OrganizationPage = () => {
   const isMobile = useIsMobile();
@@ -69,13 +70,10 @@ const OrganizationPage = () => {
           />
           {isMobile ? (
             <div className={styles.cardContainer}>
-              <Card />
-              <Card />
-              <Card />
-              <Card />
-              <Card />
-              <Card />
-              <Card />
+              <MobileSearchBar />
+              {sampleData.map((data, key) => (
+                <Card data={data} key={key} />
+              ))}
             </div>
           ) : (
             <div className={styles.tableContainer}>

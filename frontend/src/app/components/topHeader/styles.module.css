@@ -169,3 +169,9 @@
   line-height: normal;
   z-index: 13;
 }
+@media (max-width: 768px) {
+  .container {
+    background: #21232f00;
+    padding: 16px;
+  }
+}

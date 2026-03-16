@@ -55,7 +55,7 @@ a {
 }
 @media (max-width: 900px) {
   :root {
-    --table-font-size: 11px;
+    --table-font-size: 12px;
   }
 }
 @media (max-width: 500px) {

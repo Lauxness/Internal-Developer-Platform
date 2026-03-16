@@ -8,11 +8,11 @@ const Card = (props) => {
       <div className={styles.cardDetails}>
         <div className={styles.list}>
           <p>Organization Name</p>
-          <p>ProjectMoonShot Inc.</p>
+          <p>{props?.data?.organizationName}</p>
         </div>
         <div className={styles.list}>
           <p>Date Created</p>
-          <p>2024-10-21 08:01:30.556 +0000 UTC</p>
+          <p>{props?.data?.dateCreated}</p>
         </div>
       </div>
       <div className={styles.cardAction}>
