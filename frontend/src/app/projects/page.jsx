@@ -185,7 +185,11 @@ const ProjectsPage = () => {
             <div className={styles.cardContainer}>
               <MobileSearchBar />
               {sampleData.map((data, key) => (
-                <Card data={data} key={key} />
+                <Card
+                  data={data}
+                  key={key}
+                  onClick={() => router.push("/projects/view")}
+                />
               ))}
             </div>
           ) : (

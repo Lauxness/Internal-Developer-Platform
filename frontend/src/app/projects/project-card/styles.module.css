@@ -5,6 +5,7 @@
   gap: 16px;
   align-self: stretch;
   border-bottom: 1px solid #2c2d3d;
+  cursor: pointer;
 }
 .cardDetails {
   display: flex;
