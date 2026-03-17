@@ -68,26 +68,26 @@ const OrganizationPage = () => {
             topbarTitle="Organization"
             requiredButtons={["title", "add", "search"]}
           />
-          {isMobile ? (
-            <div className={styles.cardContainer}>
-              <MobileSearchBar />
-              {sampleData.map((data, key) => (
-                <Card data={data} key={key} />
-              ))}
-            </div>
-          ) : (
-            <div className={styles.tableContainer}>
-              <table className={styles.table}>
-                <thead>
-                  <tr>
-                    <th width="45%">Organization Name</th>
-                    <th width="45%">Date Created</th>
-                    <th width="10%"></th>
-                  </tr>
-                </thead>
 
-                <tbody>
-                  {sampleData.map((org, index) => {
+          <div className={styles.cardContainer}>
+            <MobileSearchBar />
+            {isMobile &&
+              sampleData.map((data, key) => <Card data={data} key={key} />)}
+          </div>
+
+          <div className={styles.tableContainer}>
+            <table className={styles.table}>
+              <thead>
+                <tr>
+                  <th width="45%">Organization Name</th>
+                  <th width="45%">Date Created</th>
+                  <th width="10%"></th>
+                </tr>
+              </thead>
+
+              <tbody>
+                {!isMobile &&
+                  sampleData.map((org, index) => {
                     return (
                       <tr key={index}>
                         <td>{org.organizationName}</td>
@@ -100,10 +100,9 @@ const OrganizationPage = () => {
                       </tr>
                     );
                   })}
-                </tbody>
-              </table>
-            </div>
-          )}
+              </tbody>
+            </table>
+          </div>
         </div>
       </div>
     </div>

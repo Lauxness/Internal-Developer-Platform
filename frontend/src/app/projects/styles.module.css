@@ -92,4 +92,13 @@
   gap: 12px;
   align-self: stretch;
   overflow: auto;
+  display: none;
+}
+@media (max-width: 768px) {
+  .cardContainer {
+    display: flex;
+  }
+  .tableContainer {
+    display: none;
+  }
 }
