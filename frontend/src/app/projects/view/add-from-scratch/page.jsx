@@ -3,6 +3,7 @@ import React, { useState } from "react";
 import globalStyle from "@/app/globalStyle.module.css";
 import TopHeader from "@/app/components/topHeader/TopHeader";
 import styles from "./styles.module.css";
+import variableStyles from "./variableStyles.module.css";
 import AddVariableModal from "../variableModals/AddVariableModal/AddVariableModal";
 import AddVolumeModal from "../variableModals/AddVolumes/AddVolumeModal";
 import AddConfigMapModal from "../variableModals/AddConfigMap/AddConfigMapModal";
@@ -10,10 +11,14 @@ import useServicesForm from "@/app/hooks/useServicesForm";
 import Alert from "@/app/components/alerts/Alert";
 import ProjectDetails from "./projectDetails";
 import Settings from "./settings";
+import useIsMobile from "@/app/hooks/useIsMobile";
 const AddServices = () => {
   const [triggerAddVariable, setTriggerAddVariable] = useState(false);
   const [triggerAddVolume, setTriggerAddVolume] = useState(false);
   const [triggerAddConfigMap, setTriggerAddConfigMap] = useState(false);
+  const [isProjectDetails, setIsProjectDetails] = useState(true);
+  const [isEnableIngress, setIsEnableIngress] = useState(false);
+  const isMobile = useIsMobile();
 
   const {
     register,
@@ -66,12 +71,23 @@ const AddServices = () => {
           <div className={styles.content}>
             <div className={styles.heading}>
               <div>
-                <p>Project Details</p>
-                <p>Settings</p>
+                <p
+                  className={`${isProjectDetails ? styles.active : null}`}
+                  onClick={() => setIsProjectDetails(true)}
+                >
+                  Project Details
+                </p>
+                <p
+                  className={`${!isProjectDetails ? styles.active : null}`}
+                  onClick={() => setIsProjectDetails(false)}
+                >
+                  Settings
+                </p>
               </div>
             </div>
             <div className={styles.contentContainer}>
               <ProjectDetails
+                className={`${styles.fieldsContainerCreateNew} ${!isMobile || (isProjectDetails && isMobile) ? styles.hasDisplay : styles.noDisplay}`}
                 register={register}
                 handleSubmit={handleSubmit}
                 errors={errors}
@@ -90,8 +106,11 @@ const AddServices = () => {
                 readinessPort={readinessPort}
                 livenessPort={livenessPort}
                 livenessPath={livenessPath}
+                setIsEnableIngress={setIsEnableIngress}
+                isEnableIngress={isEnableIngress}
               />
               <Settings
+                className={`${variableStyles.variables} ${!isMobile || (!isProjectDetails && isMobile) ? variableStyles.hasDisplay : variableStyles.noDisplay}`}
                 setTriggerAddConfigMap={setTriggerAddConfigMap}
                 setTriggerAddVariable={setTriggerAddVariable}
                 setTriggerAddVolume={setTriggerAddVolume}

@@ -4,6 +4,7 @@
   position: absolute;
   top: 0;
   left: 0;
+  padding: 5px;
   z-index: 10;
   display: flex;
   align-items: center;
@@ -12,8 +13,8 @@
 }
 .modal {
   display: flex;
-  width: 593px;
-  height: 566px;
+  max-width: 593px;
+  width: 100%;
   padding: 16px 16px 24px 16px;
   flex-direction: column;
   align-items: flex-start;
@@ -189,14 +190,11 @@
 }
 .authenticationContainer {
   display: flex;
-  padding: 12px 12px 32px 12px;
   flex-direction: column;
   justify-content: center;
   align-items: flex-start;
   gap: 16px;
   align-self: stretch;
-  border-radius: 6px;
-  background: #272b3a;
 }
 .authenticationContainer > p {
   color: #85869b;
@@ -212,4 +210,13 @@
   align-items: center;
   gap: 16px;
   align-self: stretch;
+}
+@media (max-width: 768px) {
+  .horizontalInput > div {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .horizontalInput > div > div {
+    width: 100%;
+  }
 }

@@ -102,11 +102,11 @@ const AddVariableModal = (props) => {
                       <div className={styles.horizontalInput}>
                         <div>
                           <div>
-                            <p>Protocol</p>
+                            <p>Username</p>
                             <TextField placeHolder="MongoDB" />
                           </div>
                           <div>
-                            <p>Service</p>
+                            <p>Password</p>
                             <TextField placeHolder="Select a service" />
                           </div>
                         </div>

@@ -7,13 +7,14 @@
   z-index: 10;
   display: flex;
   align-items: center;
+  padding: 5px;
   justify-content: center;
   background-color: #00000037;
 }
 .modal {
   display: flex;
-  width: 593px;
-
+  max-width: 593px;
+  width: 100%;
   padding: 16px 16px 24px 16px;
   flex-direction: column;
   align-items: flex-start;
@@ -174,28 +175,7 @@
   line-height: normal;
   letter-spacing: 0.16px;
 }
-.verticalInput textarea {
-  display: flex;
-  height: 120px;
-  padding: 12px;
-  width: 100%;
-  flex-direction: column;
-  align-items: flex-start;
-  background-color: transparent;
-  gap: 10px;
-  align-self: stretch;
-  border-radius: 4px;
-  border: 1px solid #4b4f6d;
-  resize: none;
-  color: #85869b;
-  font-size: 16px;
-  font-family: inter;
-  font-style: normal;
-  font-weight: 400;
-  outline: none;
-  line-height: normal;
-  letter-spacing: 0.16px;
-}
+
 .verticalInput textarea:focus {
   border-radius: 6px;
   border: 1px solid #959aff;
@@ -285,4 +265,13 @@
   align-items: center;
   gap: 16px;
   align-self: stretch;
+}
+@media (max-width: 768px) {
+  .horizontalInput > div {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .horizontalInput > div > div {
+    width: 100%;
+  }
 }

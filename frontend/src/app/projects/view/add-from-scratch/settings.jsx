@@ -5,11 +5,12 @@ const Settings = ({
   setTriggerAddVariable,
   setTriggerAddVolume,
   setTriggerAddConfigMap,
+  ...props
 }) => {
   const [triggerVariableDropDown, setTriggerVariableDropDown] = useState(false);
 
   return (
-    <div className={variableStyles.variables}>
+    <div {...props}>
       <div className={variableStyles.variablesHeader}>
         <div>
           <div className={variableStyles.searchContainer}>
