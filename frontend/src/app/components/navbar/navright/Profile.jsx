@@ -6,7 +6,6 @@ import useIsMobile from "@/app/hooks/useIsMobile";
 const Profile = () => {
   const isMobile = useIsMobile();
   const [open, setOpen] = useState(false);
-  const [user, setUser] = useState("");
   const sampleData = [
     {
       name: "JM Grills",

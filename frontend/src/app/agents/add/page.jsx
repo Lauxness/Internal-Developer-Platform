@@ -8,13 +8,11 @@ import createAgentStyle from "./styles.module.css";
 import Prompts from "@/app/components/prompts/Prompts";
 import useAgentForm from "@/app/hooks/useAgentForm";
 import Alert from "@/app/components/alerts/Alert";
+import Checkbox from "@/app/components/customCheckbox/Checkbox";
 
 const AddAgentPage = () => {
-  const [isChecked, setIsChecked] = useState(false);
-
-  const handleCheckboxChange = (e) => {
-    setIsChecked(e.target.checked);
-  };
+  const [useVpn, setUseVpn] = useState(false);
+  const [enableLoki, setEnableLoki] = useState(false);
   const {
     register,
     handleSubmit,
@@ -42,94 +40,131 @@ const AddAgentPage = () => {
             state="add"
             requiredButtons={["title", "save"]}
           />
+          <TopToolTip />
           {/* Create agent Container */}
-          <div className={createAgentStyle.createAgentContainer}>
-            <TopToolTip />
-            <form
-              className={createAgentStyle.inputMainContainer}
-              id="form"
-              onSubmit={handleSubmit(onSubmit)}
-            >
-              {/* Header */}
-              <div className={createAgentStyle.headerContainer}>
-                <div className={createAgentStyle.headerTxt}>
-                  <p>Agent Details</p>
-                </div>
-              </div>
-              {/* Agent name input */}
-              <div className={createAgentStyle.inputContainer}>
-                {/* Label */}
-                <div className={createAgentStyle.labelContainer}>
-                  <p>Agent Name</p>
-                  <p className={createAgentStyle.required}>*</p>
-                </div>
-                {/* Input Field */}
-                <TextField
-                  placeHolder="Enter agent name"
-                  {...register("agentName", { required: true })}
-                  hasError={!!errors.agentName}
-                />
-                <Prompts show={false} />
-              </div>
-              {/* Kubernetes API input */}
-              <div className={createAgentStyle.inputContainer}>
-                {/* Label */}
-                <div className={createAgentStyle.labelContainer}>
-                  <p>Kubernetes API Proxy Name</p>
-                  <p className={createAgentStyle.required}>*</p>
-                </div>
-                {/* Input Field */}
-                <TextField
-                  placeHolder="Enter proxy name"
-                  {...register("proxyName", { required: true })}
-                  hasError={!!errors.proxyName}
-                />
-                <Prompts show={false} />
-              </div>
-              {/* Checkbox */}
-              <div className={createAgentStyle.checkboxMainContainer}>
-                <div className={createAgentStyle.checkboxContainer}>
-                  <div className={createAgentStyle.checkbox}>
-                    {/* Checkbox */}
-                    <div className={createAgentStyle.check}>
-                      <input
-                        type="checkbox"
-                        checked={isChecked}
-                        onChange={handleCheckboxChange}
-                        className={createAgentStyle.hiddenCheckbox}
-                      />
-                    </div>
-                    {/* List */}
-                    <div className={createAgentStyle.list}>
-                      <p className={createAgentStyle.placeholderTxt}>
-                        Use Tailscale VPN
-                      </p>
-                      <p className={createAgentStyle.secondaryTxt}>
-                        Enable Tailscale for secure private networking. When
-                        enabled, <br /> the endpoint will be automatically
-                        resolved from Tailscale.
-                      </p>
-                    </div>
+          <form
+            className={createAgentStyle.formContainer}
+            id="form"
+            onSubmit={handleSubmit(onSubmit)}
+          >
+            <div className={createAgentStyle.createAgentContainer}>
+              <div className={createAgentStyle.div}></div>
+              <div className={createAgentStyle.inputMainContainer}>
+                {/* AGENT FORM */}
+                <div className={createAgentStyle.headerContainer}>
+                  <div className={createAgentStyle.headerTxt}>
+                    <p>Agent Details</p>
                   </div>
                 </div>
-              </div>
-              {/* Agent endpoint */}
-              <div className={createAgentStyle.inputContainer}>
-                {/* Label */}
-                <div className={createAgentStyle.labelContainer}>
-                  <p>Agent Endpoint</p>
-                  <p className={createAgentStyle.required}>*</p>
+                <div className={createAgentStyle.inputContainer}>
+                  <div className={createAgentStyle.labelContainer}>
+                    <p>Agent Name</p>
+                    <p className={createAgentStyle.required}>*</p>
+                  </div>
+                  <TextField
+                    placeHolder="Enter agent name"
+                    {...register("agentName", { required: true })}
+                    hasError={!!errors.agentName}
+                  />
+                  <Prompts show={false} />
                 </div>
-                {/* Input Field */}
-                <TextField
-                  placeHolder="e.g., http://agent-01.example.com:8080"
-                  {...register("agentEndpoint", { required: true })}
-                  hasError={!!errors.agentEndpoint}
+                <div className={createAgentStyle.inputContainer}>
+                  <div className={createAgentStyle.labelContainer}>
+                    <p>Kubernetes API Proxy Name</p>
+                    <p className={createAgentStyle.required}>*</p>
+                  </div>
+                  <TextField
+                    placeHolder="Enter proxy name"
+                    {...register("proxyName", { required: true })}
+                    hasError={!!errors.proxyName}
+                  />
+                  <Prompts show={false} />
+                </div>
+                <Checkbox
+                  checked={useVpn}
+                  onChange={(e) => setUseVpn(e.target.checked)}
+                  label="Use Tailscale VPN"
+                  description={
+                    <>
+                      Enable Tailscale for secure private networking. When
+                      enabled, <br />
+                      the endpoint will be automatically resolved from
+                      Tailscale.
+                    </>
+                  }
                 />
-                <Prompts show={false} />
+                {/* Agent endpoint */}
+                <div className={createAgentStyle.inputContainer}>
+                  <div className={createAgentStyle.labelContainer}>
+                    <p>Agent Endpoint</p>
+                    <p className={createAgentStyle.required}>*</p>
+                  </div>
+                  <TextField
+                    placeHolder="e.g., http://agent-01.example.com:8080"
+                    {...register("agentEndpoint", { required: true })}
+                    hasError={!!errors.agentEndpoint}
+                  />
+                  <Prompts show={false} />
+                </div>
               </div>
-            </form>
-          </div>
+
+              <div className={createAgentStyle.lokiContainer}>
+                {/* Header */}
+                <div className={createAgentStyle.headerContainer}>
+                  <div className={createAgentStyle.headerTxt}>
+                    <p>Loki Integration (Optional)</p>
+                  </div>
+                </div>
+                <Checkbox
+                  checked={enableLoki}
+                  onChange={(e) => setEnableLoki(e.target.checked)}
+                  label="Enable Loki Logging"
+                  description="Configure Loki for centralized logging and log streaming."
+                />
+
+                {enableLoki && (
+                  <>
+                    <div className={createAgentStyle.inputContainer}>
+                      <div className={createAgentStyle.labelContainer}>
+                        <p>Loki Endpoint</p>
+                        {/* <p className={createAgentStyle.required}>*</p> */}
+                      </div>
+                      <TextField
+                        placeHolder="https://loki.project-moonshot.com/"
+                        {...register("endpoint", { required: true })}
+                        hasError={!!errors.endpoint}
+                      />
+                      <Prompts show={false} />
+                    </div>
+                    <div className={createAgentStyle.inputContainer}>
+                      <div className={createAgentStyle.labelContainer}>
+                        <p>Tenant Name</p>
+                        {/* <p className={createAgentStyle.required}>*</p> */}
+                      </div>
+                      <TextField
+                        placeHolder="doks-dev"
+                        {...register("tenantName", { required: true })}
+                        hasError={!!errors.tenantName}
+                      />
+                      <Prompts show={false} />
+                    </div>
+                    <div className={createAgentStyle.inputContainer}>
+                      <div className={createAgentStyle.labelContainer}>
+                        <p>Password</p>
+                        {/* <p className={createAgentStyle.required}>*</p> */}
+                      </div>
+                      <TextField
+                        placeHolder="Enter Password"
+                        {...register("password", { required: true })}
+                        hasError={!!errors.password}
+                      />
+                      <Prompts show={false} />
+                    </div>
+                  </>
+                )}
+              </div>
+            </div>
+          </form>
         </div>
       </div>
     </div>
