@@ -86,7 +86,15 @@
   align-items: flex-start;
   gap: 12px;
   align-self: stretch;
-  overflow: auto;
+  display: none;
+}
+@media (max-width: 768px) {
+  .cardContainer {
+    display: flex;
+  }
+  .tableContainer {
+    display: none;
+  }
 }
 .searchBarContainer {
   display: flex;
@@ -103,7 +111,6 @@
   background-color: transparent;
   border: none;
   outline: none;
-  background-color: transparent;
   color: white;
   font-family: Inter;
   font-size: 16px;

@@ -171,7 +171,7 @@ const TopHeader = (props) => {
               </div>
               {triggerDropDownMenu && (
                 <div className={styles.dropDown}>
-                  <div>
+                  <div onClick={() => props?.setTriggerLogsModal?.(true)}>
                     <div>
                       <ViewLogsIcon />
                       <p>View Logs</p>

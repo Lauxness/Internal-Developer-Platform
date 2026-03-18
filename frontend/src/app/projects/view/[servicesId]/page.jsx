@@ -12,11 +12,13 @@ import CustomCheckbox from "@/app/components/checkbox/CheckBox";
 import DeleteIcon from "@/app/components/icons/delete";
 import SelectField from "@/app/components/select/SelectField";
 import ActionButton from "@/app/components/actionButton/ActionButton";
+import LogsModal from "./LogsModal/logsModas";
 const AddServices = () => {
   const [triggerVariableDropDown, setTriggerVariableDropDown] = useState(false);
   const [triggerAddVariable, setTriggerAddVariable] = useState(false);
   const [triggerAddVolume, setTriggerAddVolume] = useState(false);
   const [triggeAddConfigMap, setTriggerAddConfigMap] = useState(false);
+  const [triggerLogsModal, setTriggerLogsModal] = useState(false);
   const sampleData = [
     { id: 1, key: "REQUEST_SERVICE_GRPC", value: "request-service:50053" },
     { id: 1, key: "REQUEST_SERVICE_GRPC", value: "request-service:50053" },
@@ -27,6 +29,9 @@ const AddServices = () => {
   ];
   return (
     <div className={globalStyle.section}>
+      {triggerLogsModal && (
+        <LogsModal setTriggerLogsModal={setTriggerLogsModal} />
+      )}
       {triggerAddVariable && (
         <AddVariableModal setTriggerAddVariable={setTriggerAddVariable} />
       )}
@@ -44,6 +49,7 @@ const AddServices = () => {
             state="view"
             topbarTitle="View Services"
             requiredButtons={["back", "title", "edit", "download"]}
+            setTriggerLogsModal={setTriggerLogsModal}
           />
           <div className={styles.contentContainer}>
             <div className={styles.fieldsContainerCreateNew}>

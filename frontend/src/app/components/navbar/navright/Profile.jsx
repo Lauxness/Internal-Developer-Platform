@@ -18,35 +18,36 @@ const Profile = () => {
       {/* Profile Section */}
       <div className={styles.profileContainer}>
         {/* Profile */}
-        {!isMobile && (
-          <div className={styles.profileBadge} onClick={() => setOpen(!open)}>
-            {/* Username and Role*/}
-            {sampleData.map((data, index) => {
-              return (
-                <div className={styles.nameRole} key={index}>
-                  <p className={styles.userName}>{data.name}</p>
-                  <p className={styles.userRole}>{data.role}</p>
-                </div>
-              );
-            })}
 
-            {/* User profile*/}
-            <div className={styles.userImgContainer}>
-              <div className={styles.userPic}></div>
-              <EllipsisIcon />
-            </div>
+        <div
+          className={styles.profileBadgeButton}
+          onClick={() => setOpen(!open)}
+        >
+          {/* Username and Role*/}
+          {sampleData.map((data, index) => {
+            return (
+              <div className={styles.nameRole} key={index}>
+                <p className={styles.userName}>{data.name}</p>
+                <p className={styles.userRole}>{data.role}</p>
+              </div>
+            );
+          })}
+
+          {/* User profile*/}
+          <div className={styles.userImgContainer}>
+            <div className={styles.userPic}></div>
+            <EllipsisIcon />
           </div>
-        )}
+        </div>
 
         {/* Mobile Ellipsis */}
-        {isMobile && (
-          <div
-            className={`${styles.mobileEllipsis} ${open ? styles.active : ""}`}
-            onClick={() => setOpen(!open)}
-          >
-            <EllipsisIcon style={isMobile ? styles.rotated : ""} />
-          </div>
-        )}
+
+        <div
+          className={`${styles.mobileEllipsis} ${open ? styles.active : ""}`}
+          onClick={() => setOpen(!open)}
+        >
+          <EllipsisIcon style={isMobile ? styles.rotated : ""} />
+        </div>
 
         {/* Dropdown */}
         {open && <ProfileDropdown isMobile={isMobile} user={sampleData[0]} />}

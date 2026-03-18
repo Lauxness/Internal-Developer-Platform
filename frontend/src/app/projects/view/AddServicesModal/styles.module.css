@@ -8,11 +8,13 @@
   display: flex;
   align-items: center;
   justify-content: center;
+  padding: 5px;
   background-color: #00000037;
 }
 .modal {
   display: inline-flex;
   padding: 24px 24px 32px 24px;
+
   flex-direction: column;
   align-items: flex-start;
   gap: 48px;
@@ -70,7 +72,7 @@
 }
 .content {
   display: flex;
-  width: 545px;
+
   flex-direction: column;
   align-items: flex-start;
   gap: 16px;
