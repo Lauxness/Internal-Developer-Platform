@@ -22,7 +22,6 @@
   padding: 12px 24px;
   text-align: left;
   color: #85869b;
-  color: color(display-p3 0.5216 0.5255 0.6);
   font-family: Inter;
   font-size: 13px;
   font-style: normal;
@@ -41,7 +40,6 @@
 .tableBody td {
   padding: 12px 24px;
   color: #eeeffd;
-  color: color(display-p3 0.9333 0.9373 0.9882);
   font-family: Inter;
   font-size: 13px;
   font-style: normal;
@@ -55,9 +53,7 @@
 }
 .tableBody tr:hover {
   border-bottom: 1px solid rgba(129, 135, 255, 0.25);
-  border-bottom: 1px solid color(display-p3 0.5098 0.5294 1 / 0.25);
   background: rgba(129, 135, 255, 0.05);
-  background: color(display-p3 0.5098 0.5294 1 / 0.05);
 }
 
 .tableActions {
@@ -67,4 +63,17 @@
   align-items: center;
   gap: 12px;
   align-self: stretch;
+}
+
+/* Mobile */
+.cardContainer {
+  display: flex;
+  padding: 0 16px;
+  padding-bottom: 50px;
+  height: calc(100vh - 170px);
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  align-self: stretch;
+  overflow: auto;
 }
