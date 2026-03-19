@@ -33,11 +33,11 @@
   align-items: flex-start;
   flex: 1 0 0;
   align-self: stretch;
-  border-radius: 6px;
   height: calc(100vh - 175px);
   position: relative;
   overflow: auto;
   scrollbar-width: none;
+  padding-bottom: 60px;
 }
 .header {
   display: flex;
@@ -122,18 +122,22 @@
     align-self: stretch;
     padding: 0 16px;
     flex-direction: column;
-    gap: 16px;
+    gap: 0px;
+  }
+  .imanginaryDiv {
+    padding: 5px;
   }
   .header {
     display: none;
   }
+
   .userDetails {
     background: none;
     padding: 0px 0px 0px 0px;
-    margin-top: 16px;
+    margin-top: 32px;
   }
-  .imanginaryDiv {
-    display: none;
+  .userPermissions {
+    height: calc(100vh - 295px);
   }
 }
 @media (max-width: 768px) {

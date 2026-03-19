@@ -20,13 +20,18 @@
     align-items: center;
     gap: 16px;
     flex: 1 0 0;
+    padding: 8px 0;
   }
+  .searchBar {
+    width: 100%;
+  }
+
   .container > button {
     display: flex;
     padding: 8px;
     border: none;
     justify-content: center;
-    align-items: center;
+    align-items: end;
     gap: 12px;
     border-radius: 6px;
     background: #27293b;

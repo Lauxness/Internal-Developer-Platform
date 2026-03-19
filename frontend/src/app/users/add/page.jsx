@@ -11,6 +11,8 @@ import Alert from "@/app/components/alerts/Alert";
 import Toggle from "@/app/components/mobileToggleTab/Toggle";
 
 const AddUserPage = () => {
+  // Mobile
+  const [activeTab, setActiveTab] = useState("details");
   const {
     register,
     handleSubmit,
@@ -19,9 +21,6 @@ const AddUserPage = () => {
     triggerAlert,
     setTriggerAlert,
   } = useUserForm();
-
-  // Mobile
-  const [activeTab, setActiveTab] = useState("details");
 
   return (
     <div className={globalStyle.section}>
@@ -69,7 +68,6 @@ const AddUserPage = () => {
                   id="form"
                   onSubmit={handleSubmit(onSubmit)}
                 >
-                  {/* Role and Dropdown */}
                   <div className={addUserStyle.roleField}>
                     <p>Role</p>
                     <SelectField

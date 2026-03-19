@@ -23,7 +23,10 @@ const Toggle = ({ tabs = [], activeTab, onChange }) => {
 
       {isMobile && activeTab === "permissions" && (
         <div className={styles.container}>
-          <MobileSearchBar />
+          <div className={styles.searchBar}>
+            <MobileSearchBar />
+          </div>
+
           <button>
             <PlusIcon />
           </button>
