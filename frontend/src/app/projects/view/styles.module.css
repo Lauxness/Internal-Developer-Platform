@@ -19,7 +19,7 @@
   color: #85869b;
   font-family: Inter;
   z-index: 3;
-  font-size: var(--table-font-size);
+  font-size: 0.8rem;
   font-style: normal;
   font-weight: 500;
   line-height: normal;
@@ -41,7 +41,7 @@
   font-family: Inter;
   overflow-wrap: anywhere;
 
-  font-size: var(--table-font-size);
+  font-size: 0.8rem;
   font-style: normal;
   font-weight: 500;
   line-height: normal;
@@ -78,7 +78,7 @@
   background: rgba(22, 159, 49, 0.05);
   color: #179f31;
   font-family: Inter;
-  font-size: 12px;
+  font-size: 0.65rem;
   font-style: normal;
   font-weight: 500;
   line-height: normal;
@@ -106,7 +106,7 @@
   gap: 4px;
   color: #179f31;
   font-family: Inter;
-  font-size: 10px;
+  font-size: 0.65rem;
   font-style: normal;
   font-weight: 400;
   line-height: normal;

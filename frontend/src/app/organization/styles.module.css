@@ -30,7 +30,7 @@
 .tableContainer > table > tbody > tr > td {
   color: #eeeffd;
   font-family: Inter;
-  font-size: var(--table-font-size);
+  font-size: 0.8rem;
   font-style: normal;
   font-weight: 500;
   line-height: normal;
@@ -46,7 +46,7 @@
 .tableContainer > table > thead > tr > th {
   color: #85869b;
   font-family: Inter;
-  font-size: var(--table-font-size);
+  font-size: 0.8rem;
   font-style: normal;
   font-weight: 500;
   line-height: normal;

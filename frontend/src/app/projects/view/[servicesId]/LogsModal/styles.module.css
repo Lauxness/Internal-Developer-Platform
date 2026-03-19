@@ -62,7 +62,7 @@
   align-items: center;
   gap: 10px;
   color: #d2d3e1;
-  font-size: 16px;
+  font-size: 1rem;
   font-style: normal;
   font-weight: 500;
   line-height: normal;
@@ -84,7 +84,7 @@
     "liga" off,
     "clig" off;
   font-family: Inter;
-  font-size: 12px;
+  font-size: 0.7rem;
   font-style: normal;
   font-weight: 500;
   line-height: 22px; /* 183.333% */

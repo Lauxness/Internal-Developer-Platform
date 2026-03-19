@@ -24,7 +24,7 @@
 .list p {
   color: #85869b;
   font-family: Inter;
-  font-size: 14px;
+  font-size: 0.85rem;
   font-style: normal;
   font-weight: 400;
   line-height: normal;
@@ -33,7 +33,7 @@
 .list p:nth-child(2) {
   color: #eeeffd;
   font-family: Inter;
-  font-size: 16px;
+  font-size: 1rem;
   font-weight: 500;
 }
 .cardAction {

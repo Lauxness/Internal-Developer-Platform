@@ -3,7 +3,8 @@
   flex-direction: column;
   align-items: center;
   gap: 48px;
-  flex: 1 0 0;
+
+  height: calc(100vh - 170px);
   align-self: stretch;
 }
 .upperToolTips {
@@ -24,7 +25,7 @@
   color: #191a24;
   text-align: center;
   font-family: Inter;
-  font-size: 16px;
+  font-size: 1rem;
   font-style: normal;
   font-weight: 400;
   line-height: normal;
@@ -107,7 +108,7 @@
 .labels > p {
   color: #d2d3e1;
   font-family: Inter;
-  font-size: 16px;
+  font-size: 1rem;
   font-style: normal;
   font-weight: 400;
   line-height: normal;
@@ -115,7 +116,7 @@
 .labels > p span {
   color: #85869b;
   font-family: Inter;
-  font-size: 16px;
+  font-size: 1rem;
   font-style: normal;
   font-weight: 300;
   line-height: normal;
@@ -136,7 +137,7 @@
 .inputLabel > p {
   color: #d2d3e1;
   font-family: Inter;
-  font-size: 16px;
+  font-size: 1rem;
   font-style: normal;
   font-weight: 400;
   line-height: normal;
@@ -164,7 +165,7 @@
 .prompts > p {
   color: #d49e3d;
   font-family: Inter;
-  font-size: 14px;
+  font-size: 0.85rem;
   font-style: normal;
   font-weight: 400;
   line-height: normal;

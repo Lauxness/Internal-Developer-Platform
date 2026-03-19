@@ -45,7 +45,7 @@
 
 .header > p {
   color: #d2d3e1;
-  font-size: 24px;
+  font-size: 1.5rem;
   font-style: normal;
   font-weight: 500;
   line-height: normal;
@@ -81,7 +81,7 @@
   align-items: flex-start;
   gap: 5px;
   color: #d2d3e1;
-  font-size: 16px;
+  font-size: 1rem;
   font-style: normal;
   font-weight: 500;
   line-height: normal;
@@ -145,7 +145,7 @@
 }
 .verticalInput p {
   color: #d2d3e1;
-  font-size: 16px;
+  font-size: 1rem;
   font-style: normal;
   font-weight: 400;
   line-height: normal;
@@ -166,7 +166,7 @@
   border: 1px solid #4b4f6d;
   resize: none;
   color: #85869b;
-  font-size: 16px;
+  font-size: 1rem;
   font-family: inter;
   font-style: normal;
   font-weight: 400;
@@ -187,7 +187,7 @@
 }
 .authenticationContainer > p {
   color: #85869b;
-  font-size: 16px;
+  font-size: 1rem;
   font-style: normal;
   font-weight: 400;
   line-height: normal;

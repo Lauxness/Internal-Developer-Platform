@@ -12,7 +12,7 @@
   background-color: transparent;
   color: white;
   font-family: Inter;
-  font-size: 16px;
+  font-size: 1rem;
   outline: none;
   font-style: normal;
   font-weight: 400;
@@ -27,7 +27,7 @@
 .input:focus::placeholder {
   color: #4b4f6d;
   font-family: Inter;
-  font-size: 16px;
+  font-size: 1rem;
   font-style: normal;
   font-weight: 400;
   line-height: normal;
@@ -38,7 +38,7 @@
 .input::placeholder {
   color: #85869b;
   font-family: Inter;
-  font-size: 16px;
+  font-size: 1rem;
   font-style: normal;
   font-weight: 400;
   line-height: normal;

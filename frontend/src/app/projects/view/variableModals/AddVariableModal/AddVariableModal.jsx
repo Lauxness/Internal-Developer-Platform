@@ -112,6 +112,14 @@ const AddVariableModal = (props) => {
                         </div>
                       </div>
                     </div>
+                    <div className={styles.verticalInput}>
+                      <div>
+                        <div>
+                          <p>Custom Port (Optional)</p>
+                        </div>
+                        <TextField placeHolder="Leave empty to use service’s default port" />
+                      </div>
+                    </div>
                   </>
                 )}
               </div>

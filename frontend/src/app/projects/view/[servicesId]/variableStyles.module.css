@@ -35,7 +35,7 @@
 .searchInputGroup input {
   color: white;
   font-family: Inter;
-  font-size: 18px;
+  font-size: 0.9rem;
   font-style: normal;
   font-weight: 400;
   line-height: normal;
@@ -105,7 +105,7 @@
   border-radius: 4px;
   color: #acb0ff;
   font-family: Inter;
-  font-size: 18px;
+  font-size: 0.9rem;
   font-style: normal;
   font-weight: 400;
   line-height: normal;
@@ -120,7 +120,7 @@
   gap: 12px;
   color: #acb0ff;
   font-family: Inter;
-  font-size: 18px;
+  font-size: 0.9rem;
   font-style: normal;
   font-weight: 400;
   line-height: normal;
@@ -165,7 +165,7 @@
   flex: 1 0 0;
   align-self: stretch;
   color: #d2d3e1;
-  font-size: 15px;
+  font-size: 0.9rem;
   font-style: normal;
   font-weight: 400;
   line-height: normal;
@@ -195,7 +195,7 @@
   flex: 1 0 0;
   color: #fff;
   font-family: Inter;
-  font-size: 18px;
+  font-size: 0.9rem;
   font-style: normal;
   font-weight: 500;
   line-height: normal;
@@ -219,7 +219,7 @@
   flex: 1 0 0;
   color: #85869b;
   font-family: Inter;
-  font-size: 15px;
+  font-size: 0.9rem;
   font-style: normal;
   font-weight: 500;
   line-height: normal;
@@ -252,7 +252,7 @@
   flex: 1 0 0;
   color: #85869b;
   text-align: center;
-  font-size: 16px;
+  font-size: 1rem;
   font-style: normal;
   font-weight: 500;
   line-height: normal;
