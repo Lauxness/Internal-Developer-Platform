@@ -71,7 +71,7 @@ const AddRolePage = () => {
                       </div>
                       <div className={addRoleStyle.inputField}>
                         <TextField
-                          placeHolder="Enter name"
+                          placeHolder="Enter role name"
                           {...register("roleName", { required: true })}
                           hasError={!!errors.roleName}
                         />

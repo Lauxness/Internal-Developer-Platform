@@ -9,10 +9,12 @@ import Prompts from "@/app/components/prompts/Prompts";
 import useAgentForm from "@/app/hooks/useAgentForm";
 import Alert from "@/app/components/alerts/Alert";
 import Checkbox from "@/app/components/customCheckbox/Checkbox";
+import useIsMobile from "@/app/hooks/useIsMobile";
 
 const AddAgentPage = () => {
   const [useVpn, setUseVpn] = useState(false);
   const [enableLoki, setEnableLoki] = useState(false);
+  const isMobile = useIsMobile();
   const {
     register,
     handleSubmit,
@@ -40,7 +42,7 @@ const AddAgentPage = () => {
             state="add"
             requiredButtons={["title", "save"]}
           />
-          <TopToolTip />
+          {isMobile ? "" : <TopToolTip />}
           {/* Create agent Container */}
           <form
             className={createAgentStyle.formContainer}
@@ -52,7 +54,7 @@ const AddAgentPage = () => {
                 {/* AGENT FORM */}
                 <div className={createAgentStyle.headerContainer}>
                   <div className={createAgentStyle.headerTxt}>
-                    <p>Agent Details</p>
+                    {isMobile ? "" : <p>Agent Details</p>}
                   </div>
                 </div>
                 <div className={createAgentStyle.inputContainer}>
