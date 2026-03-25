@@ -111,34 +111,36 @@ const AddProject = () => {
                 "services-drop-down",
               ]}
             />
-            {isMobile ? (
-              <div className={styles.cardContainer}>
-                <MobileSearchBar />
-                {sampleData.map((data, key) => (
+
+            <div className={styles.cardContainer}>
+              <MobileSearchBar />
+              {isMobile &&
+                sampleData.map((data, key) => (
                   <Card
                     data={data}
                     key={key}
                     onClick={() => router.push(`${pathName}/${data.id}`)}
                   />
                 ))}
-              </div>
-            ) : (
-              <div className={styles.tableContainer}>
-                <table className={styles.table}>
-                  <thead>
-                    <tr>
-                      <th>Name</th>
-                      <th>Version</th>
-                      <th>Health</th>
-                      <th>Status</th>
-                      <th width="10%">Image</th>
-                      <th>Ingress</th>
-                      <th>Port</th>
-                      <th>Actions</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {sampleData.map((services, index) => {
+            </div>
+
+            <div className={styles.tableContainer}>
+              <table className={styles.table}>
+                <thead>
+                  <tr>
+                    <th>Name</th>
+                    <th>Version</th>
+                    <th>Health</th>
+                    <th>Status</th>
+                    <th width="10%">Image</th>
+                    <th>Ingress</th>
+                    <th>Port</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {!isMobile &&
+                    sampleData.map((services, index) => {
                       return (
                         <tr
                           key={index}
@@ -380,10 +382,9 @@ const AddProject = () => {
                         </tr>
                       );
                     })}
-                  </tbody>
-                </table>
-              </div>
-            )}
+                </tbody>
+              </table>
+            </div>
           </div>
         </div>
       </div>

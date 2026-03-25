@@ -98,6 +98,9 @@
   letter-spacing: 0.16px;
   outline: none;
 }
+.textarea::placeholder {
+  color: #85869b;
+}
 .textarea:focus {
   border-radius: 6px;
   border: 1px solid #959aff;
