@@ -122,7 +122,7 @@ const ViewAgentPage = () => {
                     </div>
                   </>
                 ) : (
-                  <div className={createAgentStyle.inputContainer}>
+                  <div className={createAgentStyle.agentInputContainer}>
                     <div className={createAgentStyle.labelContainer}>
                       <p>Agent Endpoint</p>
                       <p className={createAgentStyle.required}>*</p>

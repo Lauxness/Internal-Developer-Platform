@@ -50,7 +50,8 @@
   font-weight: 500;
   line-height: normal;
 }
-.inputContainer {
+.inputContainer,
+.agentInputContainer {
   display: flex;
   width: 500px;
   flex-direction: column;
@@ -126,8 +127,12 @@
   .lokiContainer {
     width: 100%;
   }
-  .inputContainer {
+  .inputContainer,
+  .agentInputContainer {
     width: 100%;
+  }
+  .agentInputContainer {
+    padding-top: 8px;
   }
   .headerTxt > p {
     font-size: 16px;
