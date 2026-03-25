@@ -1,5 +1,5 @@
 "use client";
-import React from "react";
+import React, { useState } from "react";
 import TopHeader from "@/app/components/topHeader/TopHeader";
 import globalStyle from "../../globalStyle.module.css";
 import addUserStyle from "./styles.module.css";
@@ -8,7 +8,11 @@ import SelectField from "@/app/components/select/SelectField";
 import Permissions from "@/app/components/permissions/Permissions";
 import useUserForm from "@/app/hooks/useUserForm";
 import Alert from "@/app/components/alerts/Alert";
+import Toggle from "@/app/components/mobileToggleTab/Toggle";
+
 const AddUserPage = () => {
+  // Mobile
+  const [activeTab, setActiveTab] = useState("details");
   const {
     register,
     handleSubmit,
@@ -36,24 +40,34 @@ const AddUserPage = () => {
             state="add"
             requiredButtons={["title", "save"]}
           />
+
           <div className={addUserStyle.addUserContainer}>
-            {/* Input fields Container  */}
+            {/* Mobile Toggle */}
+            <Toggle
+              activeTab={activeTab}
+              onChange={setActiveTab}
+              tabs={[
+                { label: "User Details", value: "details" },
+                { label: "Permissions", value: "permissions" },
+              ]}
+            />
+            {/* Input fields Container */}
             <div className={addUserStyle.inputFieldContainer}>
               {/* User Details */}
-              <div className={addUserStyle.userDetails}>
-                {/* Header */}
+              <div
+                className={`${addUserStyle.userDetails} ${activeTab !== "details" ? addUserStyle.hiddenMobile : ""}`}
+              >
                 <div className={addUserStyle.header}>
                   <div>
                     <p>User Details</p>
                   </div>
                 </div>
-                {/* Input fields */}
+                {/* Ibalhin ning form na tag */}
                 <form
                   className={addUserStyle.fields}
                   id="form"
                   onSubmit={handleSubmit(onSubmit)}
                 >
-                  {/* Role and Dropdown */}
                   <div className={addUserStyle.roleField}>
                     <p>Role</p>
                     <SelectField
@@ -68,11 +82,9 @@ const AddUserPage = () => {
                   {/* Email */}
                   <div className={addUserStyle.inputMainContainer}>
                     <div className={addUserStyle.inputContainer}>
-                      {/* Label */}
                       <div className={addUserStyle.label}>
                         <p>Email</p>
                       </div>
-                      {/* Input field */}
                       <div className={addUserStyle.inputField}>
                         <TextField
                           placeHolder="Enter email"
@@ -85,11 +97,9 @@ const AddUserPage = () => {
                   {/* Full Name */}
                   <div className={addUserStyle.inputMainContainer}>
                     <div className={addUserStyle.inputContainer}>
-                      {/* Label */}
                       <div className={addUserStyle.label}>
                         <p>Full Name</p>
                       </div>
-                      {/* Input field */}
                       <div className={addUserStyle.inputField}>
                         <TextField
                           placeHolder="Enter full name"
@@ -103,7 +113,12 @@ const AddUserPage = () => {
               </div>
 
               {/* Permissions */}
-              <Permissions />
+              <div
+                className={`${addUserStyle.userPermissions} ${activeTab !== "permissions" ? addUserStyle.hiddenMobile : ""}`}
+              >
+                <div className={addUserStyle.imanginaryDiv}></div>
+                <Permissions />
+              </div>
             </div>
           </div>
         </div>

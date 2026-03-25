@@ -9,37 +9,34 @@ import ViewIcon from "../components/icons/view";
 import DeleteIcon from "../components/icons/delete";
 import SuccessToast from "../components/toast/success/successToast";
 import ActionButton from "../components/actionButton/ActionButton";
+import MobileSearchBar from "../components/mobileSearchBar/MobileSearchBar";
+import Card from "./role-card/Card";
 
 const RolesPage = () => {
   const router = useRouter();
 
   const sampleData = [
     {
-      id: 1,
       name: "organization-owner",
       orgId: "67160a5ae69144ff19aafb86",
       permissions: "35 Permissions",
     },
     {
-      id: 2,
       name: "organization-owner",
       orgId: "67160a5ae69144ff19aafb86",
       permissions: "35 Permissions",
     },
     {
-      id: 3,
       name: "organization-owner",
       orgId: "67160a5ae69144ff19aafb86",
       permissions: "35 Permissions",
     },
     {
-      id: 4,
       name: "organization-owner",
       orgId: "67160a5ae69144ff19aafb86",
       permissions: "35 Permissions",
     },
     {
-      id: 5,
       name: "organization-owner",
       orgId: "67160a5ae69144ff19aafb86",
       permissions: "35 Permissions",
@@ -55,6 +52,21 @@ const RolesPage = () => {
             topbarTitle="Roles"
             requiredButtons={["title", "add", "search"]}
           />
+
+          {/* Mobile View */}
+          <div className={styles.cardContainer}>
+            <MobileSearchBar />
+            {sampleData.map((role, index) => {
+              return (
+                <Card
+                  role={role}
+                  key={index}
+                  onClick={() => router.push(`/roles/${index}`)}
+                />
+              );
+            })}
+          </div>
+
           {/* Users Table */}
           <div className={styles.tableContainer}>
             <table className={styles.table}>
@@ -71,8 +83,8 @@ const RolesPage = () => {
                   //role or user?
                   return (
                     <tr
-                      key={role.id}
-                      onClick={() => router.push(`/roles/${role.id}`)}
+                      key={index}
+                      onClick={() => router.push(`/roles/${index}`)}
                     >
                       <td>{role.name}</td>
                       <td>{role.orgId}</td>
