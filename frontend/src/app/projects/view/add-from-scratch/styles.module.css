@@ -332,4 +332,10 @@
   .resourceFields .inputGroup div {
     width: 100%;
   }
+  .projectDetailsHeader {
+    display: none;
+  }
+  .fieldsContainerCreateNew {
+    padding-top: 0;
+  }
 }

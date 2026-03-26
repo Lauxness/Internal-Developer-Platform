@@ -168,4 +168,7 @@
   .hamburgerMenu {
     display: flex;
   }
+  .onAdd {
+    display: none;
+  }
 }

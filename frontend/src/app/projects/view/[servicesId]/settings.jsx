@@ -1,6 +1,7 @@
 "use client";
 import React, { useState } from "react";
 import variableStyles from "./variableStyles.module.css";
+import DeleteIcon from "@/app/components/icons/delete";
 const Settings = ({
   setTriggerAddVariable,
   setTriggerAddVolume,
@@ -8,7 +9,29 @@ const Settings = ({
   ...props
 }) => {
   const [triggerVariableDropDown, setTriggerVariableDropDown] = useState(false);
-
+  const sampleData = [
+    { id: 1, key: "REQUEST_SERVICE_GRPC", value: "request-service:50053" },
+    {
+      id: 2,
+      key: "DatabaseSettings:ConnectionString",
+      value:
+        "mongodb://databaseAdmin:d2OIxck4DHZgOJNuk1A@129.212.210.84:27017/?authSource=admin",
+    },
+    { id: 1, key: "REQUEST_SERVICE_GRPC", value: "request-service:50053" },
+    {
+      id: 2,
+      key: "DatabaseSettings:ConnectionString",
+      value:
+        "mongodb://databaseAdmin:d2OIxck4DHZgOJNuk1A@129.212.210.84:27017/?authSource=admin",
+    },
+    { id: 1, key: "REQUEST_SERVICE_GRPC", value: "request-service:50053" },
+    {
+      id: 2,
+      key: "DatabaseSettings:ConnectionString",
+      value:
+        "mongodb://databaseAdmin:d2OIxck4DHZgOJNuk1A@129.212.210.84:27017/?authSource=admin",
+    },
+  ];
   return (
     <div {...props}>
       <div className={variableStyles.variablesHeader}>
@@ -111,16 +134,19 @@ const Settings = ({
                 </div>
               </div>
               <div className={variableStyles.variableList}>
-                <div className={variableStyles.emptyVariableList}>
+                {/*  <div className={variableStyles.emptyVariableList}>
                   <div>
                     <p>No Environment Variables added</p>
                   </div>
-                </div>
-                {/* <div className={variableStyles.variable}>
-                          <p>REQUEST_SERVICE_GRPC</p>
-                          <p>request-service:50053</p>
-                          <DeleteIcon />
-                        </div> */}
+                </div> */}
+                {sampleData.map((data, key) => {
+                  return (
+                    <div className={variableStyles.variable}>
+                      <p>{data.key}</p>
+                      <p>{data.value}</p>
+                    </div>
+                  );
+                })}
               </div>
             </div>
           </div>

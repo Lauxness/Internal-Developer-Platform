@@ -47,8 +47,12 @@ const TopHeader = (props) => {
           editState={editState}
         />
       )}
-      <div className={styles.container}>
-        <div className={styles.title}>
+      <div
+        className={`${styles.container} ${pathName.includes("/add") ? styles.column : ""}`}
+      >
+        <div
+          className={`${styles.title} ${pathName.includes("/add") ? styles.fullWidth : ""}`}
+        >
           {props.requiredButtons.includes("back") && (
             <div onClick={() => router.back()}>
               <BackIcon />
@@ -56,7 +60,9 @@ const TopHeader = (props) => {
           )}
           <p>{props.topbarTitle}</p>
         </div>
-        <div className={styles.actionBar}>
+        <div
+          className={`${styles.actionBar}  ${pathName.includes("/add") ? styles.fullWidth : ""}`}
+        >
           {props?.requiredButtons.includes("search") && (
             <div className={styles.searchBarContainer}>
               {!isMobile && <SearchBar />}
