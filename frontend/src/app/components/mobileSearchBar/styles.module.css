@@ -1,29 +1,62 @@
 .searchBarContainer {
   display: flex;
-
   align-items: center;
   gap: 10px;
   align-self: stretch;
-  position: relative;
 }
-.searchBarContainer > input {
+
+.searchBarWrapper {
+  position: relative;
+  width: 100%;
+  border: 1px solid #31324a00;
+  transition: width 0.35s ease;
+}
+.open {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 6px;
+  border: 1px solid #31324a;
+}
+
+.searchBar {
   width: 100%;
   padding: 11px 12px;
   padding-left: 40px;
   background-color: transparent;
   border: none;
+  opacity: 0;
+  /* pointer-events: none; */
+  transition: opacity 0.35s ease;
   outline: none;
-  background-color: transparent;
   color: white;
   font-family: Inter;
   font-size: 1.18rem;
-  outline: none;
   font-style: normal;
   font-weight: 400;
   line-height: normal;
   caret-color: #575bc7;
 }
+.searchBar::placeholder {
+  color: #85869b;
+  font-family: Inter;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: -0.09px;
+}
+.open > .searchBar {
+  opacity: 1; /*show input when open*/
+}
 .searchIcon {
   position: absolute;
-  left: 10;
+  top: 50%;
+  left: 10px;
+  transform: translateY(-50%);
+  pointer-events: none; /* so clicking the icon focuses input */
+  color: #858699;
+}
+.searchIcon:hover {
+  color: #959aff;
 }
