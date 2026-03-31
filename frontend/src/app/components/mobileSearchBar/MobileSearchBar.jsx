@@ -5,13 +5,13 @@ import SearchIcon from "../icons/search";
 const MobileSearchBar = (props) => {
   const [open, setOpen] = useState(false);
   return (
-    <form className={styles.searchBarContainer}>
+    <form className={`${styles.searchBarContainer} ${open ? styles.open : ""}`}>
+      <input type="text" placeholder="Search" className={styles.searchBar} />
       <div
-        className={`${styles.searchBarWrapper} ${open ? styles.open : ""}`}
+        className={styles.searchBtn}
         onClick={() => setOpen((open) => !open)}
       >
-        <input type="text" placeholder="Search" className={styles.searchBar} />
-        <SearchIcon className={styles.searchIcon} />
+        <SearchIcon />
       </div>
     </form>
   );
