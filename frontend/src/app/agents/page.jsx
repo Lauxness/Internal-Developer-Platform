@@ -66,41 +66,6 @@ const AgentsPage = () => {
       proxyName: "doks-onecbdev-kube-apiserver-proxy",
       dateCreated: "2/11/2026",
     },
-    {
-      name: "DOKS OneCB Dev",
-      endPoint: "http://100.64.1.9:6969",
-      type: "Tailscale",
-      proxyName: "doks-onecbdev-kube-apiserver-proxy",
-      dateCreated: "2/11/2026",
-    },
-    {
-      name: "DOKS OneCB Dev",
-      endPoint: "http://100.64.1.9:6969",
-      type: "Tailscale",
-      proxyName: "doks-onecbdev-kube-apiserver-proxy",
-      dateCreated: "2/11/2026",
-    },
-    {
-      name: "DOKS OneCB Dev",
-      endPoint: "http://100.64.1.9:6969",
-      type: "Tailscale",
-      proxyName: "doks-onecbdev-kube-apiserver-proxy",
-      dateCreated: "2/11/2026",
-    },
-    {
-      name: "DOKS OneCB Dev",
-      endPoint: "http://100.64.1.9:6969",
-      type: "Tailscale",
-      proxyName: "doks-onecbdev-kube-apiserver-proxy",
-      dateCreated: "2/11/2026",
-    },
-    {
-      name: "DOKS OneCB Dev",
-      endPoint: "http://100.64.1.9:6969",
-      type: "Tailscale",
-      proxyName: "doks-onecbdev-kube-apiserver-proxy",
-      dateCreated: "2/11/2026",
-    },
   ];
   const isMobile = useIsMobile();
   return (
